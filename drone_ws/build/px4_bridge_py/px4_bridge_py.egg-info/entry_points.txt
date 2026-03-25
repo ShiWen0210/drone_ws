@@ -1,0 +1,4 @@
+[console_scripts]
+px4_bridge_py = px4_bridge_py.px4_bridge_node:main
+px4_mission = px4_bridge_py.px4_mission:main
+

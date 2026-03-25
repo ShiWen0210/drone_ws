@@ -1,0 +1,4 @@
+[0.038s] Invoking command in '/home/jetson/Desktop/drone/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jetson/Desktop/drone/build/unitree_lidar_ros2 -- -j6 -l6
+[0.204s] [ 50%] [32mBuilding CXX object CMakeFiles/unitree_lidar_ros2_node.dir/src/unitree_lidar_ros2_node.cpp.o[0m
+[29.766s] [100%] [32m[1mLinking CXX executable unitree_lidar_ros2_node[0m
+[31.611s] [100%] Built target unitree_lidar_ros2_node

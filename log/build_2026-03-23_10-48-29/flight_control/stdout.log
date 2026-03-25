@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target hold_position_node[0m
+[100%] Built target hold_position_node
+-- Install configuration: ""
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/lib/flight_control/hold_position_node
+-- Set runtime path of "/home/jetson/Desktop/drone/install/flight_control/lib/flight_control/hold_position_node" to ""
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/ament_index/resource_index/package_run_dependencies/flight_control
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/ament_index/resource_index/parent_prefix_path/flight_control
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/environment/ament_prefix_path.sh
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/environment/ament_prefix_path.dsv
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/environment/path.sh
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/environment/path.dsv
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/local_setup.bash
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/local_setup.sh
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/local_setup.zsh
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/local_setup.dsv
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/package.dsv
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/ament_index/resource_index/packages/flight_control
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/cmake/flight_controlConfig.cmake
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/cmake/flight_controlConfig-version.cmake
+-- Installing: /home/jetson/Desktop/drone/install/flight_control/share/flight_control/package.xml

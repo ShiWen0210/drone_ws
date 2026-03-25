@@ -1,0 +1,538 @@
+[0.000000] (-) TimerEvent: {}
+[0.001111] (unitree_lidar_ros2) JobQueued: {'identifier': 'unitree_lidar_ros2', 'dependencies': OrderedDict()}
+[0.001426] (unitree_lidar_ros2) JobStarted: {'identifier': 'unitree_lidar_ros2'}
+[0.023270] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'cmake'}
+[0.024526] (unitree_lidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2', '-DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2'], 'cwd': '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '7181'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=afbfd1153b0c497def75f0b569c24c84'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/7181,unix/ubuntu:/tmp/.ICE-unix/7181'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8d6d6697_c806_40a4_9ffc_5a1c96b17d93'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=afbfd1153b0c497def75f0b569c24c84'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble')]), 'shell': False}
+[0.099277] (-) TimerEvent: {}
+[0.169178] (unitree_lidar_ros2) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199458] (-) TimerEvent: {}
+[0.275196] (unitree_lidar_ros2) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.288826] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.303881] (-) TimerEvent: {}
+[0.404599] (-) TimerEvent: {}
+[0.461992] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.471576] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.472571] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.473006] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.480006] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.504786] (-) TimerEvent: {}
+[0.605506] (-) TimerEvent: {}
+[0.658853] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.673971] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.674669] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.675682] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.685198] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.705682] (-) TimerEvent: {}
+[0.806482] (-) TimerEvent: {}
+[0.907125] (-) TimerEvent: {}
+[1.007798] (-) TimerEvent: {}
+[1.074762] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.107958] (-) TimerEvent: {}
+[1.208644] (-) TimerEvent: {}
+[1.309344] (-) TimerEvent: {}
+[1.312136] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.409518] (-) TimerEvent: {}
+[1.431907] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.447779] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.475827] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.504305] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.509655] (-) TimerEvent: {}
+[1.543336] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.609860] (-) TimerEvent: {}
+[1.650456] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.658142] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.710033] (-) TimerEvent: {}
+[1.810774] (-) TimerEvent: {}
+[1.840659] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.898451] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.910944] (-) TimerEvent: {}
+[1.985436] (unitree_lidar_ros2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.007664] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[2.012762] (-) TimerEvent: {}
+[2.113826] (-) TimerEvent: {}
+[2.179344] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[2.180198] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.214002] (-) TimerEvent: {}
+[2.314701] (-) TimerEvent: {}
+[2.370557] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[2.372780] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[2.414878] (-) TimerEvent: {}
+[2.503610] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[2.515029] (-) TimerEvent: {}
+[2.538393] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[2.615219] (-) TimerEvent: {}
+[2.676460] (unitree_lidar_ros2) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[2.700343] (unitree_lidar_ros2) StdoutLine: {'line': b'--   Found eigen3, version 3.4.0\n'}
+[2.715383] (-) TimerEvent: {}
+[2.767990] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[2.768533] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[2.815560] (-) TimerEvent: {}
+[2.846479] (unitree_lidar_ros2) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[2.893030] (unitree_lidar_ros2) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[2.915738] (-) TimerEvent: {}
+[2.974181] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so  \n'}
+[2.974815] (unitree_lidar_ros2) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)\n'}
+[3.015911] (-) TimerEvent: {}
+[3.116747] (-) TimerEvent: {}
+[3.217616] (-) TimerEvent: {}
+[3.318617] (-) TimerEvent: {}
+[3.421000] (-) TimerEvent: {}
+[3.521689] (-) TimerEvent: {}
+[3.622398] (-) TimerEvent: {}
+[3.723123] (-) TimerEvent: {}
+[3.823844] (-) TimerEvent: {}
+[3.924603] (-) TimerEvent: {}
+[4.025280] (-) TimerEvent: {}
+[4.125967] (-) TimerEvent: {}
+[4.226668] (-) TimerEvent: {}
+[4.327382] (-) TimerEvent: {}
+[4.428095] (-) TimerEvent: {}
+[4.528806] (-) TimerEvent: {}
+[4.629496] (-) TimerEvent: {}
+[4.730168] (-) TimerEvent: {}
+[4.830900] (-) TimerEvent: {}
+[4.931623] (-) TimerEvent: {}
+[5.032308] (-) TimerEvent: {}
+[5.133056] (-) TimerEvent: {}
+[5.166461] (unitree_lidar_ros2) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[5.200050] (unitree_lidar_ros2) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.25\n'}
+[5.233237] (-) TimerEvent: {}
+[5.259648] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  \n'}
+[5.262104] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[5.333428] (-) TimerEvent: {}
+[5.383316] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[5.433600] (-) TimerEvent: {}
+[5.534324] (-) TimerEvent: {}
+[5.635057] (-) TimerEvent: {}
+[5.686073] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[5.699314] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[5.711238] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[5.735227] (-) TimerEvent: {}
+[5.835949] (-) TimerEvent: {}
+[5.936685] (-) TimerEvent: {}
+[6.037654] (-) TimerEvent: {}
+[6.042952] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[6.137832] (-) TimerEvent: {}
+[6.238528] (-) TimerEvent: {}
+[6.332257] (unitree_lidar_ros2) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[6.338648] (-) TimerEvent: {}
+[6.439296] (-) TimerEvent: {}
+[6.539993] (-) TimerEvent: {}
+[6.640719] (-) TimerEvent: {}
+[6.647413] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so  \n'}
+[6.649358] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so  \n'}
+[6.685072] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so  \n'}
+[6.688285] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so  \n'}
+[6.690099] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[6.694265] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so  \n'}
+[6.694985] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.12  \n'}
+[6.695728] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.12  \n'}
+[6.697830] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so  \n'}
+[6.700951] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so  \n'}
+[6.703168] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so  \n'}
+[6.704765] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so  \n'}
+[6.706661] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so  \n'}
+[6.708586] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so  \n'}
+[6.710132] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so  \n'}
+[6.711882] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so  \n'}
+[6.713612] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so  \n'}
+[6.715257] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so  \n'}
+[6.717133] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so  \n'}
+[6.718741] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so  \n'}
+[6.720200] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  \n'}
+[6.720869] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_MODELER: /usr/include/pcl-1.12  \n'}
+[6.721929] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  \n'}
+[6.723594] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so  \n'}
+[6.725377] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so  \n'}
+[6.728871] (unitree_lidar_ros2) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:23 (find_package):\n'}
+[6.729173] (unitree_lidar_ros2) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[6.729325] (unitree_lidar_ros2) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[6.729462] (unitree_lidar_ros2) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[6.729601] (unitree_lidar_ros2) StderrLine: {'line': b'\n'}
+[6.729727] (unitree_lidar_ros2) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[6.729853] (unitree_lidar_ros2) StderrLine: {'line': b'\n'}
+[6.729976] (unitree_lidar_ros2) StderrLine: {'line': b'    /usr\n'}
+[6.730102] (unitree_lidar_ros2) StderrLine: {'line': b'\n'}
+[6.730226] (unitree_lidar_ros2) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[6.730351] (unitree_lidar_ros2) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.730473] (unitree_lidar_ros2) StderrLine: {'line': b'\x1b[0m\n'}
+[6.740823] (-) TimerEvent: {}
+[6.748066] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.18 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[6.841021] (-) TimerEvent: {}
+[6.941721] (-) TimerEvent: {}
+[7.042364] (-) TimerEvent: {}
+[7.143040] (-) TimerEvent: {}
+[7.166811] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.243221] (-) TimerEvent: {}
+[7.322942] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Generating done\n'}
+[7.343420] (-) TimerEvent: {}
+[7.351410] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Build files have been written to: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2\n'}
+[7.414476] (unitree_lidar_ros2) CommandEnded: {'returncode': 0}
+[7.415627] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'build'}
+[7.415697] (unitree_lidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2', '--', '-j6', '-l6'], 'cwd': '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '7181'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=afbfd1153b0c497def75f0b569c24c84'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/7181,unix/ubuntu:/tmp/.ICE-unix/7181'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8d6d6697_c806_40a4_9ffc_5a1c96b17d93'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=afbfd1153b0c497def75f0b569c24c84'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble')]), 'shell': False}
+[7.443594] (-) TimerEvent: {}
+[7.544257] (-) TimerEvent: {}
+[7.554261] (unitree_lidar_ros2) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/unitree_lidar_ros2_node.dir/src/unitree_lidar_ros2_node.cpp.o\x1b[0m\n'}
+[7.644455] (-) TimerEvent: {}
+[7.745155] (-) TimerEvent: {}
+[7.845823] (-) TimerEvent: {}
+[7.946546] (-) TimerEvent: {}
+[8.047240] (-) TimerEvent: {}
+[8.147907] (-) TimerEvent: {}
+[8.248575] (-) TimerEvent: {}
+[8.349265] (-) TimerEvent: {}
+[8.449955] (-) TimerEvent: {}
+[8.550722] (-) TimerEvent: {}
+[8.651582] (-) TimerEvent: {}
+[8.752301] (-) TimerEvent: {}
+[8.852997] (-) TimerEvent: {}
+[8.953652] (-) TimerEvent: {}
+[9.054332] (-) TimerEvent: {}
+[9.155046] (-) TimerEvent: {}
+[9.255774] (-) TimerEvent: {}
+[9.356514] (-) TimerEvent: {}
+[9.457216] (-) TimerEvent: {}
+[9.557930] (-) TimerEvent: {}
+[9.658606] (-) TimerEvent: {}
+[9.759303] (-) TimerEvent: {}
+[9.859960] (-) TimerEvent: {}
+[9.960660] (-) TimerEvent: {}
+[10.061345] (-) TimerEvent: {}
+[10.162117] (-) TimerEvent: {}
+[10.262830] (-) TimerEvent: {}
+[10.363514] (-) TimerEvent: {}
+[10.464236] (-) TimerEvent: {}
+[10.564974] (-) TimerEvent: {}
+[10.665758] (-) TimerEvent: {}
+[10.766486] (-) TimerEvent: {}
+[10.867145] (-) TimerEvent: {}
+[10.967847] (-) TimerEvent: {}
+[11.068550] (-) TimerEvent: {}
+[11.169238] (-) TimerEvent: {}
+[11.269928] (-) TimerEvent: {}
+[11.370638] (-) TimerEvent: {}
+[11.471338] (-) TimerEvent: {}
+[11.572071] (-) TimerEvent: {}
+[11.672862] (-) TimerEvent: {}
+[11.773593] (-) TimerEvent: {}
+[11.874244] (-) TimerEvent: {}
+[11.974906] (-) TimerEvent: {}
+[12.075625] (-) TimerEvent: {}
+[12.176370] (-) TimerEvent: {}
+[12.277129] (-) TimerEvent: {}
+[12.377858] (-) TimerEvent: {}
+[12.478637] (-) TimerEvent: {}
+[12.579377] (-) TimerEvent: {}
+[12.680122] (-) TimerEvent: {}
+[12.780853] (-) TimerEvent: {}
+[12.881529] (-) TimerEvent: {}
+[12.982257] (-) TimerEvent: {}
+[13.082958] (-) TimerEvent: {}
+[13.183651] (-) TimerEvent: {}
+[13.284333] (-) TimerEvent: {}
+[13.385054] (-) TimerEvent: {}
+[13.485764] (-) TimerEvent: {}
+[13.586484] (-) TimerEvent: {}
+[13.687662] (-) TimerEvent: {}
+[13.788316] (-) TimerEvent: {}
+[13.889040] (-) TimerEvent: {}
+[13.989734] (-) TimerEvent: {}
+[14.090447] (-) TimerEvent: {}
+[14.191144] (-) TimerEvent: {}
+[14.291850] (-) TimerEvent: {}
+[14.392580] (-) TimerEvent: {}
+[14.493292] (-) TimerEvent: {}
+[14.593992] (-) TimerEvent: {}
+[14.694685] (-) TimerEvent: {}
+[14.795346] (-) TimerEvent: {}
+[14.896076] (-) TimerEvent: {}
+[14.996868] (-) TimerEvent: {}
+[15.097594] (-) TimerEvent: {}
+[15.198327] (-) TimerEvent: {}
+[15.299074] (-) TimerEvent: {}
+[15.399821] (-) TimerEvent: {}
+[15.502049] (-) TimerEvent: {}
+[15.630565] (-) TimerEvent: {}
+[15.731314] (-) TimerEvent: {}
+[15.832013] (-) TimerEvent: {}
+[15.932766] (-) TimerEvent: {}
+[16.033478] (-) TimerEvent: {}
+[16.134159] (-) TimerEvent: {}
+[16.234856] (-) TimerEvent: {}
+[16.335558] (-) TimerEvent: {}
+[16.436268] (-) TimerEvent: {}
+[16.536992] (-) TimerEvent: {}
+[16.637721] (-) TimerEvent: {}
+[16.738388] (-) TimerEvent: {}
+[16.839084] (-) TimerEvent: {}
+[16.939775] (-) TimerEvent: {}
+[17.040500] (-) TimerEvent: {}
+[17.141204] (-) TimerEvent: {}
+[17.241889] (-) TimerEvent: {}
+[17.342593] (-) TimerEvent: {}
+[17.443305] (-) TimerEvent: {}
+[17.543998] (-) TimerEvent: {}
+[17.644712] (-) TimerEvent: {}
+[17.745400] (-) TimerEvent: {}
+[17.846096] (-) TimerEvent: {}
+[17.946811] (-) TimerEvent: {}
+[18.047514] (-) TimerEvent: {}
+[18.148226] (-) TimerEvent: {}
+[18.248956] (-) TimerEvent: {}
+[18.349661] (-) TimerEvent: {}
+[18.450377] (-) TimerEvent: {}
+[18.551118] (-) TimerEvent: {}
+[18.651826] (-) TimerEvent: {}
+[18.752528] (-) TimerEvent: {}
+[18.853238] (-) TimerEvent: {}
+[18.953950] (-) TimerEvent: {}
+[19.054730] (-) TimerEvent: {}
+[19.155509] (-) TimerEvent: {}
+[19.256263] (-) TimerEvent: {}
+[19.357028] (-) TimerEvent: {}
+[19.457788] (-) TimerEvent: {}
+[19.558547] (-) TimerEvent: {}
+[19.659292] (-) TimerEvent: {}
+[19.760032] (-) TimerEvent: {}
+[19.860912] (-) TimerEvent: {}
+[19.961651] (-) TimerEvent: {}
+[20.062386] (-) TimerEvent: {}
+[20.163241] (-) TimerEvent: {}
+[20.263986] (-) TimerEvent: {}
+[20.364739] (-) TimerEvent: {}
+[20.465443] (-) TimerEvent: {}
+[20.566147] (-) TimerEvent: {}
+[20.666923] (-) TimerEvent: {}
+[20.767586] (-) TimerEvent: {}
+[20.868293] (-) TimerEvent: {}
+[20.969017] (-) TimerEvent: {}
+[21.069704] (-) TimerEvent: {}
+[21.170425] (-) TimerEvent: {}
+[21.271152] (-) TimerEvent: {}
+[21.371865] (-) TimerEvent: {}
+[21.472590] (-) TimerEvent: {}
+[21.573300] (-) TimerEvent: {}
+[21.674065] (-) TimerEvent: {}
+[21.774734] (-) TimerEvent: {}
+[21.875536] (-) TimerEvent: {}
+[21.976208] (-) TimerEvent: {}
+[22.076920] (-) TimerEvent: {}
+[22.177610] (-) TimerEvent: {}
+[22.278312] (-) TimerEvent: {}
+[22.379017] (-) TimerEvent: {}
+[22.479730] (-) TimerEvent: {}
+[22.580469] (-) TimerEvent: {}
+[22.681171] (-) TimerEvent: {}
+[22.781865] (-) TimerEvent: {}
+[22.882570] (-) TimerEvent: {}
+[22.983264] (-) TimerEvent: {}
+[23.083973] (-) TimerEvent: {}
+[23.184702] (-) TimerEvent: {}
+[23.285400] (-) TimerEvent: {}
+[23.386098] (-) TimerEvent: {}
+[23.486811] (-) TimerEvent: {}
+[23.587522] (-) TimerEvent: {}
+[23.688234] (-) TimerEvent: {}
+[23.788961] (-) TimerEvent: {}
+[23.889661] (-) TimerEvent: {}
+[23.990339] (-) TimerEvent: {}
+[24.091032] (-) TimerEvent: {}
+[24.191728] (-) TimerEvent: {}
+[24.292454] (-) TimerEvent: {}
+[24.393164] (-) TimerEvent: {}
+[24.493872] (-) TimerEvent: {}
+[24.594581] (-) TimerEvent: {}
+[24.695315] (-) TimerEvent: {}
+[24.795990] (-) TimerEvent: {}
+[24.896717] (-) TimerEvent: {}
+[24.997425] (-) TimerEvent: {}
+[25.098175] (-) TimerEvent: {}
+[25.199098] (-) TimerEvent: {}
+[25.299814] (-) TimerEvent: {}
+[25.400546] (-) TimerEvent: {}
+[25.501264] (-) TimerEvent: {}
+[25.601958] (-) TimerEvent: {}
+[25.702784] (-) TimerEvent: {}
+[25.803878] (-) TimerEvent: {}
+[25.904601] (-) TimerEvent: {}
+[26.005325] (-) TimerEvent: {}
+[26.106019] (-) TimerEvent: {}
+[26.206728] (-) TimerEvent: {}
+[26.307523] (-) TimerEvent: {}
+[26.408575] (-) TimerEvent: {}
+[26.509311] (-) TimerEvent: {}
+[26.610028] (-) TimerEvent: {}
+[26.710760] (-) TimerEvent: {}
+[26.811474] (-) TimerEvent: {}
+[26.912202] (-) TimerEvent: {}
+[27.012983] (-) TimerEvent: {}
+[27.113703] (-) TimerEvent: {}
+[27.214426] (-) TimerEvent: {}
+[27.315118] (-) TimerEvent: {}
+[27.415845] (-) TimerEvent: {}
+[27.516580] (-) TimerEvent: {}
+[27.617306] (-) TimerEvent: {}
+[27.718006] (-) TimerEvent: {}
+[27.818727] (-) TimerEvent: {}
+[27.919449] (-) TimerEvent: {}
+[28.020146] (-) TimerEvent: {}
+[28.120886] (-) TimerEvent: {}
+[28.221602] (-) TimerEvent: {}
+[28.322314] (-) TimerEvent: {}
+[28.423007] (-) TimerEvent: {}
+[28.523738] (-) TimerEvent: {}
+[28.624528] (-) TimerEvent: {}
+[28.725219] (-) TimerEvent: {}
+[28.825935] (-) TimerEvent: {}
+[28.926640] (-) TimerEvent: {}
+[29.027334] (-) TimerEvent: {}
+[29.128058] (-) TimerEvent: {}
+[29.228816] (-) TimerEvent: {}
+[29.329528] (-) TimerEvent: {}
+[29.430234] (-) TimerEvent: {}
+[29.530935] (-) TimerEvent: {}
+[29.631646] (-) TimerEvent: {}
+[29.732327] (-) TimerEvent: {}
+[29.833049] (-) TimerEvent: {}
+[29.933832] (-) TimerEvent: {}
+[30.034505] (-) TimerEvent: {}
+[30.135195] (-) TimerEvent: {}
+[30.235883] (-) TimerEvent: {}
+[30.336589] (-) TimerEvent: {}
+[30.437269] (-) TimerEvent: {}
+[30.537959] (-) TimerEvent: {}
+[30.638642] (-) TimerEvent: {}
+[30.739334] (-) TimerEvent: {}
+[30.840059] (-) TimerEvent: {}
+[30.940795] (-) TimerEvent: {}
+[31.041506] (-) TimerEvent: {}
+[31.142202] (-) TimerEvent: {}
+[31.242902] (-) TimerEvent: {}
+[31.343624] (-) TimerEvent: {}
+[31.444302] (-) TimerEvent: {}
+[31.545035] (-) TimerEvent: {}
+[31.645729] (-) TimerEvent: {}
+[31.746415] (-) TimerEvent: {}
+[31.847119] (-) TimerEvent: {}
+[31.947826] (-) TimerEvent: {}
+[32.048542] (-) TimerEvent: {}
+[32.149236] (-) TimerEvent: {}
+[32.249944] (-) TimerEvent: {}
+[32.350657] (-) TimerEvent: {}
+[32.451359] (-) TimerEvent: {}
+[32.552063] (-) TimerEvent: {}
+[32.652834] (-) TimerEvent: {}
+[32.753514] (-) TimerEvent: {}
+[32.854215] (-) TimerEvent: {}
+[32.954900] (-) TimerEvent: {}
+[33.055594] (-) TimerEvent: {}
+[33.156284] (-) TimerEvent: {}
+[33.256990] (-) TimerEvent: {}
+[33.357704] (-) TimerEvent: {}
+[33.458423] (-) TimerEvent: {}
+[33.559147] (-) TimerEvent: {}
+[33.659833] (-) TimerEvent: {}
+[33.760558] (-) TimerEvent: {}
+[33.861258] (-) TimerEvent: {}
+[33.961972] (-) TimerEvent: {}
+[34.062644] (-) TimerEvent: {}
+[34.163339] (-) TimerEvent: {}
+[34.264036] (-) TimerEvent: {}
+[34.364764] (-) TimerEvent: {}
+[34.465463] (-) TimerEvent: {}
+[34.566181] (-) TimerEvent: {}
+[34.666885] (-) TimerEvent: {}
+[34.767593] (-) TimerEvent: {}
+[34.868317] (-) TimerEvent: {}
+[34.969045] (-) TimerEvent: {}
+[35.069708] (-) TimerEvent: {}
+[35.170463] (-) TimerEvent: {}
+[35.271157] (-) TimerEvent: {}
+[35.371822] (-) TimerEvent: {}
+[35.472515] (-) TimerEvent: {}
+[35.573186] (-) TimerEvent: {}
+[35.673863] (-) TimerEvent: {}
+[35.774558] (-) TimerEvent: {}
+[35.875229] (-) TimerEvent: {}
+[35.975899] (-) TimerEvent: {}
+[36.076689] (-) TimerEvent: {}
+[36.177405] (-) TimerEvent: {}
+[36.278123] (-) TimerEvent: {}
+[36.378809] (-) TimerEvent: {}
+[36.479788] (-) TimerEvent: {}
+[36.580605] (-) TimerEvent: {}
+[36.681278] (-) TimerEvent: {}
+[36.781957] (-) TimerEvent: {}
+[36.882668] (-) TimerEvent: {}
+[36.983343] (-) TimerEvent: {}
+[37.084063] (-) TimerEvent: {}
+[37.184752] (-) TimerEvent: {}
+[37.285459] (-) TimerEvent: {}
+[37.386132] (-) TimerEvent: {}
+[37.486810] (-) TimerEvent: {}
+[37.587491] (-) TimerEvent: {}
+[37.688169] (-) TimerEvent: {}
+[37.788904] (-) TimerEvent: {}
+[37.889590] (-) TimerEvent: {}
+[37.990260] (-) TimerEvent: {}
+[38.090934] (-) TimerEvent: {}
+[38.191618] (-) TimerEvent: {}
+[38.292304] (-) TimerEvent: {}
+[38.393014] (-) TimerEvent: {}
+[38.493707] (-) TimerEvent: {}
+[38.594470] (-) TimerEvent: {}
+[38.695202] (-) TimerEvent: {}
+[38.795891] (-) TimerEvent: {}
+[38.896562] (-) TimerEvent: {}
+[38.997236] (-) TimerEvent: {}
+[39.097923] (-) TimerEvent: {}
+[39.198744] (-) TimerEvent: {}
+[39.299445] (-) TimerEvent: {}
+[39.324132] (unitree_lidar_ros2) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable unitree_lidar_ros2_node\x1b[0m\n'}
+[39.399627] (-) TimerEvent: {}
+[39.500387] (-) TimerEvent: {}
+[39.601822] (-) TimerEvent: {}
+[39.702605] (-) TimerEvent: {}
+[39.803440] (-) TimerEvent: {}
+[39.904127] (-) TimerEvent: {}
+[40.004903] (-) TimerEvent: {}
+[40.105616] (-) TimerEvent: {}
+[40.206362] (-) TimerEvent: {}
+[40.307143] (-) TimerEvent: {}
+[40.407902] (-) TimerEvent: {}
+[40.508623] (-) TimerEvent: {}
+[40.609307] (-) TimerEvent: {}
+[40.710022] (-) TimerEvent: {}
+[40.810748] (-) TimerEvent: {}
+[40.911425] (-) TimerEvent: {}
+[41.012164] (-) TimerEvent: {}
+[41.112890] (-) TimerEvent: {}
+[41.203320] (unitree_lidar_ros2) StdoutLine: {'line': b'[100%] Built target unitree_lidar_ros2_node\n'}
+[41.213044] (-) TimerEvent: {}
+[41.236580] (unitree_lidar_ros2) CommandEnded: {'returncode': 0}
+[41.238910] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'install'}
+[41.264246] (unitree_lidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2'], 'cwd': '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '7181'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=afbfd1153b0c497def75f0b569c24c84'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/7181,unix/ubuntu:/tmp/.ICE-unix/7181'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/8d6d6697_c806_40a4_9ffc_5a1c96b17d93'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.93'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=afbfd1153b0c497def75f0b569c24c84'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble')]), 'shell': False}
+[41.286128] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[41.286751] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/lib/unitree_lidar_ros2/unitree_lidar_ros2_node\n'}
+[41.291683] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Set runtime path of "/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/lib/unitree_lidar_ros2/unitree_lidar_ros2_node" to ""\n'}
+[41.292566] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/view.rviz\n'}
+[41.292849] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/launch.py\n'}
+[41.293103] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/ament_index/resource_index/package_run_dependencies/unitree_lidar_ros2\n'}
+[41.293383] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/ament_index/resource_index/parent_prefix_path/unitree_lidar_ros2\n'}
+[41.293740] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.sh\n'}
+[41.294022] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.dsv\n'}
+[41.294316] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.sh\n'}
+[41.294595] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.dsv\n'}
+[41.294888] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.bash\n'}
+[41.295165] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.sh\n'}
+[41.295466] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.zsh\n'}
+[41.295744] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.dsv\n'}
+[41.296020] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.dsv\n'}
+[41.296396] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/ament_index/resource_index/packages/unitree_lidar_ros2\n'}
+[41.296822] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config.cmake\n'}
+[41.297062] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config-version.cmake\n'}
+[41.297339] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.xml\n'}
+[41.301775] (unitree_lidar_ros2) CommandEnded: {'returncode': 0}
+[41.313149] (-) TimerEvent: {}
+[41.367312] (unitree_lidar_ros2) JobEnded: {'identifier': 'unitree_lidar_ros2', 'rc': 0}
+[41.369411] (-) EventReactorShutdown: {}

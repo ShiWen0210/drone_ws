@@ -1,0 +1,83 @@
+[0.037s] Invoking command in '/home/jetson/Desktop/drone/build/unitree_lidar_ros': /usr/bin/cmake /home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_ros/src/unitree_lidar_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/install/unitree_lidar_ros
+[0.073s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.074s]   Compatibility with CMake < 2.8.12 will be removed from a future version of
+[0.074s]   CMake.
+[0.074s] 
+[0.074s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[0.074s]   CMake that the project does not need compatibility with older versions.
+[0.074s] 
+[0.074s] [0m
+[0.171s] -- The C compiler identification is GNU 11.4.0
+[0.302s] -- The CXX compiler identification is GNU 11.4.0
+[0.321s] -- Detecting C compiler ABI info
+[0.505s] -- Detecting C compiler ABI info - done
+[0.519s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.519s] -- Detecting C compile features
+[0.520s] -- Detecting C compile features - done
+[0.531s] -- Detecting CXX compiler ABI info
+[0.739s] -- Detecting CXX compiler ABI info - done
+[0.759s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.759s] -- Detecting CXX compile features
+[0.760s] -- Detecting CXX compile features - done
+[0.789s] -- Checking for module 'eigen3'
+[0.814s] --   Found eigen3, version 3.4.0
+[0.923s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[0.923s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.980s] -- Checking for module 'flann'
+[1.019s] --   Found flann, version 1.9.1
+[1.314s] -- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so  
+[1.314s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[4.711s] -- Checking for module 'libusb-1.0'
+[4.734s] --   Found libusb-1.0, version 1.0.25
+[4.802s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  
+[4.804s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.909s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[5.219s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[5.232s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[5.245s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[5.527s] -- Found Qhull version 8.0.2
+[5.811s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[6.093s] -- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so  
+[6.094s] -- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so  
+[6.096s] -- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so  
+[6.098s] -- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so  
+[6.099s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so  
+[6.101s] -- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so  
+[6.102s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[6.103s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[6.105s] -- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so  
+[6.107s] -- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so  
+[6.109s] -- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so  
+[6.111s] -- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so  
+[6.112s] -- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so  
+[6.114s] -- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so  
+[6.116s] -- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so  
+[6.118s] -- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so  
+[6.120s] -- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so  
+[6.121s] -- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so  
+[6.123s] -- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so  
+[6.125s] -- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so  
+[6.126s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[6.127s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[6.128s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[6.130s] -- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so  
+[6.131s] -- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so  
+[6.151s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[6.152s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[6.152s]   asked CMake to find a package configuration file provided by "catkin", but
+[6.152s]   CMake did not find one.
+[6.152s] 
+[6.152s]   Could not find a package configuration file provided by "catkin" with any
+[6.152s]   of the following names:
+[6.152s] 
+[6.153s]     catkinConfig.cmake
+[6.153s]     catkin-config.cmake
+[6.153s] 
+[6.153s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[6.153s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[6.153s]   provides a separate development package or SDK, be sure it has been
+[6.153s]   installed.
+[6.154s] 
+[6.154s] [0m
+[6.154s] -- Configuring incomplete, errors occurred!
+[6.154s] See also "/home/jetson/Desktop/drone/build/unitree_lidar_ros/CMakeFiles/CMakeOutput.log".

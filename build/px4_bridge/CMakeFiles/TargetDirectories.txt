@@ -1,0 +1,10 @@
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/uninstall.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/px4_bridge_uninstall.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/px4_bridge_node.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/test.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/edit_cache.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/rebuild_cache.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/list_install_components.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/install.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/install/local.dir
+/home/jetson/Desktop/drone/build/px4_bridge/CMakeFiles/install/strip.dir

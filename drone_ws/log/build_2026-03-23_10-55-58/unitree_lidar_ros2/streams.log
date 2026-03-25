@@ -1,0 +1,27 @@
+[0.034s] Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2 -- -j6 -l6
+[0.201s] [ 50%] [32mBuilding CXX object CMakeFiles/unitree_lidar_ros2_node.dir/src/unitree_lidar_ros2_node.cpp.o[0m
+[29.296s] [100%] [32m[1mLinking CXX executable unitree_lidar_ros2_node[0m
+[30.910s] [100%] Built target unitree_lidar_ros2_node
+[30.950s] Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2 -- -j6 -l6
+[30.956s] Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2
+[30.976s] -- Install configuration: ""
+[30.977s] -- Execute custom install script
+[30.978s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/lib/unitree_lidar_ros2/unitree_lidar_ros2_node
+[31.000s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/view.rviz
+[31.021s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/launch.py
+[31.042s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/package_run_dependencies/unitree_lidar_ros2
+[31.061s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/parent_prefix_path/unitree_lidar_ros2
+[31.085s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.sh
+[31.109s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.dsv
+[31.132s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.sh
+[31.152s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.dsv
+[31.175s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.bash
+[31.197s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.sh
+[31.221s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.zsh
+[31.244s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.dsv
+[31.265s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.dsv
+[31.287s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/packages/unitree_lidar_ros2
+[31.312s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config.cmake
+[31.340s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config-version.cmake
+[31.361s] -- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.xml
+[31.391s] Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>flight_control</name>
+  <version>0.0.1</version>
+  <description>Simple hold-position controller</description>
+  <maintainer email="you@example.com">maintainer</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+</package>

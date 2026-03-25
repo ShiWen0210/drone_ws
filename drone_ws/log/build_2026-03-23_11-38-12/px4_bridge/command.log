@@ -1,0 +1,4 @@
+Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/px4_bridge -- -j6 -l6
+Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge' returned '0': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/px4_bridge -- -j6 -l6
+Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge': /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/px4_bridge
+Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge' returned '0': /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/px4_bridge

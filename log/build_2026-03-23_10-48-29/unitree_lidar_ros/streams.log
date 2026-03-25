@@ -1,0 +1,38 @@
+[0.040s] Invoking command in '/home/jetson/Desktop/drone/build/unitree_lidar_ros': /usr/bin/cmake /home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_ros/src/unitree_lidar_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/install/unitree_lidar_ros
+[0.089s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.089s]   Compatibility with CMake < 2.8.12 will be removed from a future version of
+[0.089s]   CMake.
+[0.089s] 
+[0.089s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[0.089s]   CMake that the project does not need compatibility with older versions.
+[0.090s] 
+[0.090s] [0m
+[0.100s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.168s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[0.808s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.820s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.106s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.118s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.130s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.404s] -- Found Qhull version 8.0.2
+[1.685s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.000s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[2.001s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[2.001s]   asked CMake to find a package configuration file provided by "catkin", but
+[2.001s]   CMake did not find one.
+[2.001s] 
+[2.002s]   Could not find a package configuration file provided by "catkin" with any
+[2.002s]   of the following names:
+[2.002s] 
+[2.002s]     catkinConfig.cmake
+[2.002s]     catkin-config.cmake
+[2.002s] 
+[2.003s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[2.003s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[2.003s]   provides a separate development package or SDK, be sure it has been
+[2.003s]   installed.
+[2.003s] 
+[2.003s] [0m
+[2.004s] -- Configuring incomplete, errors occurred!
+[2.004s] See also "/home/jetson/Desktop/drone/build/unitree_lidar_ros/CMakeFiles/CMakeOutput.log".
+[2.034s] Invoked command in '/home/jetson/Desktop/drone/build/unitree_lidar_ros' returned '1': /usr/bin/cmake /home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_ros/src/unitree_lidar_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/install/unitree_lidar_ros

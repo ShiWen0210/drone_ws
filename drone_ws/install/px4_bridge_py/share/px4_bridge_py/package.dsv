@@ -1,0 +1,6 @@
+source;share/px4_bridge_py/hook/pythonpath.ps1
+source;share/px4_bridge_py/hook/pythonpath.dsv
+source;share/px4_bridge_py/hook/pythonpath.sh
+source;../../build/px4_bridge_py/share/px4_bridge_py/hook/pythonpath_develop.ps1
+source;../../build/px4_bridge_py/share/px4_bridge_py/hook/pythonpath_develop.dsv
+source;../../build/px4_bridge_py/share/px4_bridge_py/hook/pythonpath_develop.sh

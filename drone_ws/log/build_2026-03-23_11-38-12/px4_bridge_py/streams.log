@@ -1,0 +1,19 @@
+[1.319s] Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py': PYTHONPATH=/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/build --no-deps
+[1.790s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[1.790s]   warnings.warn(
+[1.847s] running develop
+[2.178s] running egg_info
+[2.179s] writing px4_bridge_py.egg-info/PKG-INFO
+[2.179s] writing dependency_links to px4_bridge_py.egg-info/dependency_links.txt
+[2.179s] writing entry points to px4_bridge_py.egg-info/entry_points.txt
+[2.180s] writing requirements to px4_bridge_py.egg-info/requires.txt
+[2.180s] writing top-level names to px4_bridge_py.egg-info/top_level.txt
+[2.184s] reading manifest file 'px4_bridge_py.egg-info/SOURCES.txt'
+[2.211s] writing manifest file 'px4_bridge_py.egg-info/SOURCES.txt'
+[2.214s] running build_ext
+[2.214s] Creating /home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/python3.10/site-packages/px4-bridge-py.egg-link (link to .)
+[2.216s] Installing px4_bridge_py script to /home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/px4_bridge_py
+[2.217s] Installing px4_mission script to /home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/px4_bridge_py
+[2.217s] 
+[2.217s] Installed /home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py
+[2.299s] Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py' returned '0': PYTHONPATH=/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/build --no-deps

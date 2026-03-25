@@ -1,0 +1,1 @@
+Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk -- -j6 -l6

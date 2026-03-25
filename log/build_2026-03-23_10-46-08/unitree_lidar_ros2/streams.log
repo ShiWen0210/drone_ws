@@ -1,0 +1,93 @@
+[0.036s] Invoking command in '/home/jetson/Desktop/drone/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/install/unitree_lidar_ros2
+[0.162s] -- The C compiler identification is GNU 11.4.0
+[0.293s] -- The CXX compiler identification is GNU 11.4.0
+[0.315s] -- Detecting C compiler ABI info
+[0.501s] -- Detecting C compiler ABI info - done
+[0.517s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.519s] -- Detecting C compile features
+[0.520s] -- Detecting C compile features - done
+[0.527s] -- Detecting CXX compiler ABI info
+[0.745s] -- Detecting CXX compiler ABI info - done
+[0.782s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.783s] -- Detecting CXX compile features
+[0.784s] -- Detecting CXX compile features - done
+[0.789s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.234s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.580s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.699s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[1.897s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.925s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.953s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.013s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.095s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.317s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.335s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.754s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.837s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.994s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.017s] -- Looking for pthread.h
+[3.364s] -- Looking for pthread.h - found
+[3.365s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.624s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.627s] -- Found Threads: TRUE  
+[3.745s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[3.771s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[3.890s] -- Checking for module 'eigen3'
+[3.915s] --   Found eigen3, version 3.4.0
+[3.970s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[3.971s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[4.042s] -- Checking for module 'flann'
+[4.074s] --   Found flann, version 1.9.1
+[4.153s] -- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so  
+[4.154s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[6.029s] -- Checking for module 'libusb-1.0'
+[6.052s] --   Found libusb-1.0, version 1.0.25
+[6.118s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  
+[6.121s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[6.240s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[6.542s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[6.553s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[6.564s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[6.831s] -- Found Qhull version 8.0.2
+[7.104s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[7.370s] -- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so  
+[7.371s] -- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so  
+[7.373s] -- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so  
+[7.374s] -- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so  
+[7.376s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so  
+[7.378s] -- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so  
+[7.378s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[7.379s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[7.380s] -- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so  
+[7.382s] -- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so  
+[7.384s] -- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so  
+[7.386s] -- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so  
+[7.387s] -- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so  
+[7.389s] -- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so  
+[7.391s] -- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so  
+[7.393s] -- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so  
+[7.394s] -- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so  
+[7.396s] -- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so  
+[7.398s] -- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so  
+[7.399s] -- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so  
+[7.401s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[7.401s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[7.402s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[7.404s] -- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so  
+[7.405s] -- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so  
+[7.409s] [33mCMake Warning (dev) at CMakeLists.txt:23 (find_package):
+[7.409s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[7.410s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[7.410s]   command to set the policy and suppress this warning.
+[7.410s] 
+[7.410s]   CMake variable PCL_ROOT is set to:
+[7.410s] 
+[7.410s]     /usr
+[7.410s] 
+[7.411s]   For compatibility, CMake is ignoring the variable.
+[7.411s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[7.411s] [0m
+[7.426s] -- Found tf2_ros: 0.25.18 (/opt/ros/humble/share/tf2_ros/cmake)
+[7.777s] -- Configuring done
+[7.859s] -- Generating done
+[7.883s] -- Build files have been written to: /home/jetson/Desktop/drone/build/unitree_lidar_ros2

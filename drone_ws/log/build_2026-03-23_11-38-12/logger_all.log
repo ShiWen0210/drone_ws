@@ -1,0 +1,428 @@
+[0.224s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.225s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff8c67fcd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff8c7b10f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff8c7b10f0>>)
+[0.577s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.577s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.578s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.578s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jetson/Desktop/drone/drone_ws'
+[0.578s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.579s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.603s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.604s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ignore', 'ignore_ament_install']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore_ament_install'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_pkg']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_pkg'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_meta']
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_meta'
+[0.605s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ros']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ros'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['cmake', 'python']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'cmake'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['python_setup_py']
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python_setup_py'
+[0.606s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.607s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.608s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extensions ['ignore', 'ignore_ament_install']
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extension 'ignore'
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extension 'ignore_ament_install'
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extensions ['colcon_pkg']
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extension 'colcon_pkg'
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extensions ['colcon_meta']
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extension 'colcon_meta'
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extensions ['ros']
+[0.609s] Level 1:colcon.colcon_core.package_identification:_identify(src/flight_control) by extension 'ros'
+[0.614s] DEBUG:colcon.colcon_core.package_identification:Package 'src/flight_control' with type 'ros.catkin' and name 'flight_control'
+[0.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extension 'ignore'
+[0.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extension 'ignore_ament_install'
+[0.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extensions ['colcon_pkg']
+[0.615s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extension 'colcon_pkg'
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extensions ['colcon_meta']
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extension 'colcon_meta'
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extensions ['ros']
+[0.616s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge) by extension 'ros'
+[0.617s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_bridge' with type 'ros.catkin' and name 'px4_bridge'
+[0.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extensions ['ignore', 'ignore_ament_install']
+[0.617s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extension 'ignore'
+[0.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extension 'ignore_ament_install'
+[0.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extensions ['colcon_pkg']
+[0.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extension 'colcon_pkg'
+[0.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extensions ['colcon_meta']
+[0.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extension 'colcon_meta'
+[0.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extensions ['ros']
+[0.618s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extension 'ros'
+[0.619s] DEBUG:colcon.colcon_core.package_identification:Failed to parse potential ROS package manifest in'src/px4_bridge_py': Error(s) in package 'src/px4_bridge_py/package.xml':
+Error(s):
+- The manifest of package "px4_bridge_py" (with format version 3) must not contain the following tags: build_type
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extensions ['cmake', 'python']
+[0.619s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extension 'cmake'
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extension 'python'
+[0.620s] DEBUG:colcon.colcon_core.package_identification:Python package in 'src/px4_bridge_py' passes arguments to the setup() function which requires a different identification extension than 'python'
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extensions ['python_setup_py']
+[0.620s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_bridge_py) by extension 'python_setup_py'
+[1.147s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_bridge_py' with type 'python' and name 'px4_bridge_py'
+[1.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extensions ['ignore', 'ignore_ament_install']
+[1.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extension 'ignore'
+[1.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extension 'ignore_ament_install'
+[1.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extensions ['colcon_pkg']
+[1.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extension 'colcon_pkg'
+[1.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extensions ['colcon_meta']
+[1.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extension 'colcon_meta'
+[1.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extensions ['ros']
+[1.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extension 'ros'
+[1.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extensions ['cmake', 'python']
+[1.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extension 'cmake'
+[1.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extension 'python'
+[1.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extensions ['python_setup_py']
+[1.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main) by extension 'python_setup_py'
+[1.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extensions ['ignore', 'ignore_ament_install']
+[1.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extension 'ignore'
+[1.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extension 'ignore_ament_install'
+[1.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extensions ['colcon_pkg']
+[1.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extension 'colcon_pkg'
+[1.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extensions ['colcon_meta']
+[1.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extension 'colcon_meta'
+[1.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extensions ['ros']
+[1.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extension 'ros'
+[1.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extensions ['cmake', 'python']
+[1.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extension 'cmake'
+[1.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extension 'python'
+[1.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extensions ['python_setup_py']
+[1.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/docs) by extension 'python_setup_py'
+[1.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros) by extensions ['ignore', 'ignore_ament_install']
+[1.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros) by extension 'ignore'
+[1.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros) ignored
+[1.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[1.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extension 'ignore'
+[1.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extension 'ignore_ament_install'
+[1.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extensions ['colcon_pkg']
+[1.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extension 'colcon_pkg'
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extensions ['colcon_meta']
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extension 'colcon_meta'
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extensions ['ros']
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extension 'ros'
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extensions ['cmake', 'python']
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extension 'cmake'
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extension 'python'
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extensions ['python_setup_py']
+[1.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2) by extension 'python_setup_py'
+[1.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extensions ['ignore', 'ignore_ament_install']
+[1.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extension 'ignore'
+[1.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extension 'ignore_ament_install'
+[1.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extensions ['colcon_pkg']
+[1.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extension 'colcon_pkg'
+[1.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extensions ['colcon_meta']
+[1.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extension 'colcon_meta'
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extensions ['ros']
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extension 'ros'
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extensions ['cmake', 'python']
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extension 'cmake'
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extension 'python'
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extensions ['python_setup_py']
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src) by extension 'python_setup_py'
+[1.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extension 'ignore'
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extension 'ignore_ament_install'
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extensions ['colcon_pkg']
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extension 'colcon_pkg'
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extensions ['colcon_meta']
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extension 'colcon_meta'
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extensions ['ros']
+[1.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2) by extension 'ros'
+[1.159s] DEBUG:colcon.colcon_core.package_identification:Package 'src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2' with type 'ros.ament_cmake' and name 'unitree_lidar_ros2'
+[1.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extensions ['ignore', 'ignore_ament_install']
+[1.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extension 'ignore'
+[1.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extension 'ignore_ament_install'
+[1.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extensions ['colcon_pkg']
+[1.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extension 'colcon_pkg'
+[1.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extensions ['colcon_meta']
+[1.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extension 'colcon_meta'
+[1.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extensions ['ros']
+[1.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extension 'ros'
+[1.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extensions ['cmake', 'python']
+[1.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extension 'cmake'
+[1.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/unilidar_sdk2-main/unitree_lidar_sdk) by extension 'python'
+[1.163s] DEBUG:colcon.colcon_core.package_identification:Package 'src/unilidar_sdk2-main/unitree_lidar_sdk' with type 'cmake' and name 'unitree_lidar_sdk'
+[1.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.164s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.210s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.210s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.214s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/jetson/px4_ros_ws/install
+[1.217s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 324 installed packages in /opt/ros/humble
+[1.248s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.336s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'cmake_args' from command line to 'None'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'cmake_target' from command line to 'None'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'cmake_clean_cache' from command line to 'False'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'cmake_clean_first' from command line to 'False'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'cmake_force_configure' from command line to 'False'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'ament_cmake_args' from command line to 'None'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'catkin_cmake_args' from command line to 'None'
+[1.337s] Level 5:colcon.colcon_core.verb:set package 'flight_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.337s] DEBUG:colcon.colcon_core.verb:Building package 'flight_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/Desktop/drone/drone_ws/build/flight_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/Desktop/drone/drone_ws/install/flight_control', 'merge_install': False, 'path': '/home/jetson/Desktop/drone/drone_ws/src/flight_control', 'symlink_install': True, 'test_result_base': None}
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'cmake_args' from command line to 'None'
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'cmake_target' from command line to 'None'
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[1.338s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.338s] DEBUG:colcon.colcon_core.verb:Building package 'px4_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge', 'merge_install': False, 'path': '/home/jetson/Desktop/drone/drone_ws/src/px4_bridge', 'symlink_install': True, 'test_result_base': None}
+[1.339s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'cmake_args' from command line to 'None'
+[1.339s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'cmake_target' from command line to 'None'
+[1.339s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.339s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'cmake_clean_cache' from command line to 'False'
+[1.339s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'cmake_clean_first' from command line to 'False'
+[1.339s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'cmake_force_configure' from command line to 'False'
+[1.339s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'ament_cmake_args' from command line to 'None'
+[1.339s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'catkin_cmake_args' from command line to 'None'
+[1.340s] Level 5:colcon.colcon_core.verb:set package 'px4_bridge_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.340s] DEBUG:colcon.colcon_core.verb:Building package 'px4_bridge_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py', 'merge_install': False, 'path': '/home/jetson/Desktop/drone/drone_ws/src/px4_bridge_py', 'symlink_install': True, 'test_result_base': None}
+[1.340s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'cmake_args' from command line to 'None'
+[1.340s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'cmake_target' from command line to 'None'
+[1.340s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.340s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[1.340s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[1.341s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[1.341s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[1.341s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[1.341s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.341s] DEBUG:colcon.colcon_core.verb:Building package 'unitree_lidar_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2', 'merge_install': False, 'path': '/home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2', 'symlink_install': True, 'test_result_base': None}
+[1.341s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'cmake_args' from command line to 'None'
+[1.341s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'cmake_target' from command line to 'None'
+[1.342s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.342s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'cmake_clean_cache' from command line to 'False'
+[1.342s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'cmake_clean_first' from command line to 'False'
+[1.342s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'cmake_force_configure' from command line to 'False'
+[1.342s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'ament_cmake_args' from command line to 'None'
+[1.342s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'catkin_cmake_args' from command line to 'None'
+[1.342s] Level 5:colcon.colcon_core.verb:set package 'unitree_lidar_sdk' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.342s] DEBUG:colcon.colcon_core.verb:Building package 'unitree_lidar_sdk' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk', 'merge_install': False, 'path': '/home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_sdk', 'symlink_install': True, 'test_result_base': None}
+[1.342s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.344s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.345s] INFO:colcon.colcon_ros.task.catkin.build:Building ROS package in '/home/jetson/Desktop/drone/drone_ws/src/flight_control' with build type 'catkin'
+[1.345s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetson/Desktop/drone/drone_ws/src/flight_control'
+[1.349s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.350s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.350s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.358s] INFO:colcon.colcon_ros.task.catkin.build:Building ROS package in '/home/jetson/Desktop/drone/drone_ws/src/px4_bridge' with build type 'catkin'
+[1.358s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetson/Desktop/drone/drone_ws/src/px4_bridge'
+[1.358s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.359s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.365s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetson/Desktop/drone/drone_ws/src/px4_bridge_py'
+[1.365s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.366s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.372s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2' with build type 'ament_cmake'
+[1.372s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2'
+[1.372s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.373s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.378s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_sdk'
+[1.379s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.379s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/flight_control': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/flight_control -- -j6 -l6
+[1.400s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/px4_bridge -- -j6 -l6
+[1.979s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2 -- -j6 -l6
+[1.990s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk -- -j6 -l6
+[1.996s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/flight_control' returned '0': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/flight_control -- -j6 -l6
+[2.016s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/flight_control': /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/flight_control
+[2.034s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge' returned '0': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/px4_bridge -- -j6 -l6
+[2.035s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge': /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/px4_bridge
+[2.057s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/flight_control' returned '0': /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/flight_control
+[2.057s] Level 1:colcon.colcon_core.shell:create_environment_hook('flight_control', 'ros_package_path')
+[2.058s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/ros_package_path.ps1'
+[2.060s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/ros_package_path.dsv'
+[2.061s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/ros_package_path.sh'
+[2.063s] Level 1:colcon.colcon_core.shell:create_environment_hook('flight_control', 'pkg_config_path')
+[2.063s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/pkg_config_path.ps1'
+[2.064s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/pkg_config_path.dsv'
+[2.065s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/pkg_config_path.sh'
+[2.076s] Level 1:colcon.colcon_core.shell:create_environment_hook('flight_control', 'pkg_config_path_multiarch')
+[2.077s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/pkg_config_path_multiarch.ps1'
+[2.078s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/pkg_config_path_multiarch.dsv'
+[2.079s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/pkg_config_path_multiarch.sh'
+[2.081s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(flight_control)
+[2.087s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/flight_control' for CMake module files
+[2.089s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/flight_control' for CMake config files
+[2.090s] Level 1:colcon.colcon_core.shell:create_environment_hook('flight_control', 'cmake_prefix_path')
+[2.090s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/cmake_prefix_path.ps1'
+[2.092s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/cmake_prefix_path.dsv'
+[2.093s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/hook/cmake_prefix_path.sh'
+[2.094s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/flight_control/lib'
+[2.095s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/flight_control/bin'
+[2.095s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/flight_control/lib/pkgconfig/flight_control.pc'
+[2.095s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/flight_control/lib/python3.10/site-packages'
+[2.096s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/flight_control/bin'
+[2.097s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/package.ps1'
+[2.100s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/package.dsv'
+[2.101s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/package.sh'
+[2.103s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/package.bash'
+[2.106s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/package.zsh'
+[2.108s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Desktop/drone/drone_ws/install/flight_control/share/colcon-core/packages/flight_control)
+[2.112s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge' returned '0': /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/px4_bridge
+[2.113s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_bridge', 'ros_package_path')
+[2.113s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/ros_package_path.ps1'
+[2.114s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/ros_package_path.dsv'
+[2.115s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/ros_package_path.sh'
+[2.116s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_bridge', 'pkg_config_path')
+[2.117s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/pkg_config_path.ps1'
+[2.118s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/pkg_config_path.dsv'
+[2.119s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/pkg_config_path.sh'
+[2.120s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_bridge', 'pkg_config_path_multiarch')
+[2.120s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/pkg_config_path_multiarch.ps1'
+[2.121s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/pkg_config_path_multiarch.dsv'
+[2.122s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/pkg_config_path_multiarch.sh'
+[2.123s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_bridge)
+[2.128s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge' for CMake module files
+[2.129s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge' for CMake config files
+[2.129s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_bridge', 'cmake_prefix_path')
+[2.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/cmake_prefix_path.ps1'
+[2.131s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/cmake_prefix_path.dsv'
+[2.138s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/hook/cmake_prefix_path.sh'
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/lib'
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/bin'
+[2.140s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/lib/pkgconfig/px4_bridge.pc'
+[2.141s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/lib/python3.10/site-packages'
+[2.141s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/bin'
+[2.142s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.ps1'
+[2.145s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.dsv'
+[2.146s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.sh'
+[2.148s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.bash'
+[2.150s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.zsh'
+[2.151s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/colcon-core/packages/px4_bridge)
+[2.166s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2 -- -j6 -l6
+[2.170s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2
+[2.183s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk' returned '0': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk -- -j6 -l6
+[2.182s] WARNING:colcon.colcon_cmake.task.cmake.build:Could not run installation step for package 'unitree_lidar_sdk' because it has no 'install' target
+[2.183s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(unitree_lidar_sdk)
+[2.184s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk' for CMake module files
+[2.185s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk' for CMake config files
+[2.186s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/bin'
+[2.186s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/lib/pkgconfig/unitree_lidar_sdk.pc'
+[2.187s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/lib/python3.10/site-packages'
+[2.188s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/bin'
+[2.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/share/unitree_lidar_sdk/package.ps1'
+[2.192s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/share/unitree_lidar_sdk/package.dsv'
+[2.192s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/share/unitree_lidar_sdk/package.sh'
+[2.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/share/unitree_lidar_sdk/package.bash'
+[2.194s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/share/unitree_lidar_sdk/package.zsh'
+[2.195s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_sdk/share/colcon-core/packages/unitree_lidar_sdk)
+[2.218s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(unitree_lidar_ros2)
+[2.219s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2' for CMake module files
+[2.220s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2
+[2.221s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2' for CMake config files
+[2.222s] Level 1:colcon.colcon_core.shell:create_environment_hook('unitree_lidar_ros2', 'cmake_prefix_path')
+[2.222s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/hook/cmake_prefix_path.ps1'
+[2.224s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/hook/cmake_prefix_path.dsv'
+[2.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/hook/cmake_prefix_path.sh'
+[2.226s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/lib'
+[2.227s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/bin'
+[2.227s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/lib/pkgconfig/unitree_lidar_ros2.pc'
+[2.228s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/lib/python3.10/site-packages'
+[2.228s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/bin'
+[2.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.ps1'
+[2.230s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.dsv'
+[2.232s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.sh'
+[2.233s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.bash'
+[2.234s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.zsh'
+[2.236s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/colcon-core/packages/unitree_lidar_ros2)
+[2.237s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(unitree_lidar_ros2)
+[2.238s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2' for CMake module files
+[2.239s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2' for CMake config files
+[2.240s] Level 1:colcon.colcon_core.shell:create_environment_hook('unitree_lidar_ros2', 'cmake_prefix_path')
+[2.241s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/hook/cmake_prefix_path.ps1'
+[2.242s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/hook/cmake_prefix_path.dsv'
+[2.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/hook/cmake_prefix_path.sh'
+[2.245s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/lib'
+[2.245s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/bin'
+[2.245s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/lib/pkgconfig/unitree_lidar_ros2.pc'
+[2.246s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/lib/python3.10/site-packages'
+[2.247s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/bin'
+[2.248s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.ps1'
+[2.249s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.dsv'
+[2.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.sh'
+[2.252s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.bash'
+[2.253s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.zsh'
+[2.254s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/colcon-core/packages/unitree_lidar_ros2)
+[2.684s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py': PYTHONPATH=/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/build --no-deps
+[3.662s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_bridge_py', 'pythonpath_develop')
+[3.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/share/px4_bridge_py/hook/pythonpath_develop.ps1'
+[3.665s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py' returned '0': PYTHONPATH=/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/build --no-deps
+[3.666s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/share/px4_bridge_py/hook/pythonpath_develop.dsv'
+[3.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge_py/share/px4_bridge_py/hook/pythonpath_develop.sh'
+[3.670s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py' for CMake module files
+[3.671s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py' for CMake config files
+[3.673s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib'
+[3.673s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/bin'
+[3.673s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/pkgconfig/px4_bridge_py.pc'
+[3.674s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/lib/python3.10/site-packages'
+[3.674s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4_bridge_py', 'pythonpath')
+[3.675s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/px4_bridge_py/hook/pythonpath.ps1'
+[3.676s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/px4_bridge_py/hook/pythonpath.dsv'
+[3.677s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/px4_bridge_py/hook/pythonpath.sh'
+[3.680s] Level 1:colcon.colcon_core.environment:checking '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/bin'
+[3.680s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4_bridge_py)
+[3.681s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/px4_bridge_py/package.ps1'
+[3.683s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/px4_bridge_py/package.dsv'
+[3.685s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/px4_bridge_py/package.sh'
+[3.687s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/px4_bridge_py/package.bash'
+[3.689s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/px4_bridge_py/package.zsh'
+[3.690s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetson/Desktop/drone/drone_ws/install/px4_bridge_py/share/colcon-core/packages/px4_bridge_py)
+[3.692s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.693s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.694s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.694s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.714s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.715s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.715s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.756s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.757s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/Desktop/drone/drone_ws/install/local_setup.ps1'
+[3.760s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson/Desktop/drone/drone_ws/install/_local_setup_util_ps1.py'
+[3.764s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/Desktop/drone/drone_ws/install/setup.ps1'
+[3.768s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/Desktop/drone/drone_ws/install/local_setup.sh'
+[3.770s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetson/Desktop/drone/drone_ws/install/_local_setup_util_sh.py'
+[3.772s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/Desktop/drone/drone_ws/install/setup.sh'
+[3.776s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/Desktop/drone/drone_ws/install/local_setup.bash'
+[3.778s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/Desktop/drone/drone_ws/install/setup.bash'
+[3.782s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetson/Desktop/drone/drone_ws/install/local_setup.zsh'
+[3.784s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetson/Desktop/drone/drone_ws/install/setup.zsh'

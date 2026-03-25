@@ -1,0 +1,4 @@
+Invoking command in '/home/jetson/Desktop/drone/build/unitree_lidar_sdk': /usr/bin/cmake /home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_sdk -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/install/unitree_lidar_sdk
+Invoked command in '/home/jetson/Desktop/drone/build/unitree_lidar_sdk' returned '0': /usr/bin/cmake /home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_sdk -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/install/unitree_lidar_sdk
+Invoking command in '/home/jetson/Desktop/drone/build/unitree_lidar_sdk': /usr/bin/cmake --build /home/jetson/Desktop/drone/build/unitree_lidar_sdk -- -j6 -l6
+Invoked command in '/home/jetson/Desktop/drone/build/unitree_lidar_sdk' returned '0': /usr/bin/cmake --build /home/jetson/Desktop/drone/build/unitree_lidar_sdk -- -j6 -l6

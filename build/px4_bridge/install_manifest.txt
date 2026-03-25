@@ -1,0 +1,16 @@
+/home/jetson/Desktop/drone/install/px4_bridge/lib/px4_bridge/px4_bridge_node
+/home/jetson/Desktop/drone/install/px4_bridge/share/ament_index/resource_index/package_run_dependencies/px4_bridge
+/home/jetson/Desktop/drone/install/px4_bridge/share/ament_index/resource_index/parent_prefix_path/px4_bridge
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/environment/ament_prefix_path.sh
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/environment/ament_prefix_path.dsv
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/environment/path.sh
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/environment/path.dsv
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/local_setup.bash
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/local_setup.sh
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/local_setup.zsh
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/local_setup.dsv
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/package.dsv
+/home/jetson/Desktop/drone/install/px4_bridge/share/ament_index/resource_index/packages/px4_bridge
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/cmake/px4_bridgeConfig.cmake
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/cmake/px4_bridgeConfig-version.cmake
+/home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/package.xml

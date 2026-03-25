@@ -1,0 +1,120 @@
+[0.026s] Invoking command in '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2 -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2
+[0.168s] -- The C compiler identification is GNU 11.4.0
+[0.274s] -- The CXX compiler identification is GNU 11.4.0
+[0.287s] -- Detecting C compiler ABI info
+[0.461s] -- Detecting C compiler ABI info - done
+[0.470s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.471s] -- Detecting C compile features
+[0.471s] -- Detecting C compile features - done
+[0.479s] -- Detecting CXX compiler ABI info
+[0.658s] -- Detecting CXX compiler ABI info - done
+[0.673s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.673s] -- Detecting CXX compile features
+[0.674s] -- Detecting CXX compile features - done
+[0.684s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.073s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.311s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[1.431s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.447s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.475s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.503s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.542s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.649s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.657s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.839s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.897s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.984s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.006s] -- Looking for pthread.h
+[2.178s] -- Looking for pthread.h - found
+[2.179s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.369s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.371s] -- Found Threads: TRUE  
+[2.502s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.537s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[2.675s] -- Checking for module 'eigen3'
+[2.699s] --   Found eigen3, version 3.4.0
+[2.767s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[2.767s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.845s] -- Checking for module 'flann'
+[2.892s] --   Found flann, version 1.9.1
+[2.973s] -- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so  
+[2.973s] -- FLANN found (include: /usr/include, lib: /usr/lib/aarch64-linux-gnu/libflann_cpp.so)
+[5.165s] -- Checking for module 'libusb-1.0'
+[5.199s] --   Found libusb-1.0, version 1.0.25
+[5.258s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  
+[5.261s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[5.382s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[5.685s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[5.698s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[5.710s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[6.042s] -- Found Qhull version 8.0.2
+[6.331s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[6.646s] -- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so  
+[6.648s] -- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so  
+[6.684s] -- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so  
+[6.687s] -- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so  
+[6.689s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so  
+[6.693s] -- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so  
+[6.693s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[6.694s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[6.696s] -- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so  
+[6.699s] -- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so  
+[6.702s] -- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so  
+[6.703s] -- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so  
+[6.705s] -- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so  
+[6.707s] -- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so  
+[6.709s] -- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so  
+[6.710s] -- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so  
+[6.712s] -- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so  
+[6.714s] -- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so  
+[6.716s] -- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so  
+[6.717s] -- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so  
+[6.719s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[6.719s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[6.720s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[6.722s] -- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so  
+[6.724s] -- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so  
+[6.727s] [33mCMake Warning (dev) at CMakeLists.txt:23 (find_package):
+[6.728s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[6.728s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[6.728s]   command to set the policy and suppress this warning.
+[6.728s] 
+[6.728s]   CMake variable PCL_ROOT is set to:
+[6.728s] 
+[6.728s]     /usr
+[6.729s] 
+[6.729s]   For compatibility, CMake is ignoring the variable.
+[6.729s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[6.729s] [0m
+[6.747s] -- Found tf2_ros: 0.25.18 (/opt/ros/humble/share/tf2_ros/cmake)
+[7.165s] -- Configuring done
+[7.322s] -- Generating done
+[7.350s] -- Build files have been written to: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2
+[7.413s] Invoked command in '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/src/unitree_lidar_ros2 -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2
+[7.414s] Invoking command in '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2 -- -j6 -l6
+[7.553s] [ 50%] [32mBuilding CXX object CMakeFiles/unitree_lidar_ros2_node.dir/src/unitree_lidar_ros2_node.cpp.o[0m
+[39.323s] [100%] [32m[1mLinking CXX executable unitree_lidar_ros2_node[0m
+[41.202s] [100%] Built target unitree_lidar_ros2_node
+[41.236s] Invoked command in '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2 -- -j6 -l6
+[41.265s] Invoking command in '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2
+[41.285s] -- Install configuration: ""
+[41.285s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/lib/unitree_lidar_ros2/unitree_lidar_ros2_node
+[41.291s] -- Set runtime path of "/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/lib/unitree_lidar_ros2/unitree_lidar_ros2_node" to ""
+[41.291s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/view.rviz
+[41.291s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/launch.py
+[41.292s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/ament_index/resource_index/package_run_dependencies/unitree_lidar_ros2
+[41.292s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/ament_index/resource_index/parent_prefix_path/unitree_lidar_ros2
+[41.292s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.sh
+[41.292s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.dsv
+[41.293s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.sh
+[41.293s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.dsv
+[41.293s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.bash
+[41.294s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.sh
+[41.294s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.zsh
+[41.294s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.dsv
+[41.294s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.dsv
+[41.295s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/ament_index/resource_index/packages/unitree_lidar_ros2
+[41.295s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config.cmake
+[41.295s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config-version.cmake
+[41.296s] -- Installing: /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.xml
+[41.301s] Invoked command in '/home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jetson/Desktop/drone/unilidar_sdk2-main/unitree_lidar_ros2/build/unitree_lidar_ros2

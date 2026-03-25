@@ -1,0 +1,447 @@
+[0.000000] (-) TimerEvent: {}
+[0.000694] (flight_control) JobQueued: {'identifier': 'flight_control', 'dependencies': OrderedDict()}
+[0.000799] (px4_bridge) JobQueued: {'identifier': 'px4_bridge', 'dependencies': OrderedDict()}
+[0.001447] (unitree_lidar_ros2) JobQueued: {'identifier': 'unitree_lidar_ros2', 'dependencies': OrderedDict()}
+[0.001785] (unitree_lidar_sdk) JobQueued: {'identifier': 'unitree_lidar_sdk', 'dependencies': OrderedDict()}
+[0.002079] (flight_control) JobStarted: {'identifier': 'flight_control'}
+[0.013832] (px4_bridge) JobStarted: {'identifier': 'px4_bridge'}
+[0.021219] (unitree_lidar_ros2) JobStarted: {'identifier': 'unitree_lidar_ros2'}
+[0.028375] (unitree_lidar_sdk) JobStarted: {'identifier': 'unitree_lidar_sdk'}
+[0.038620] (flight_control) JobProgress: {'identifier': 'flight_control', 'progress': 'cmake'}
+[0.039994] (flight_control) JobProgress: {'identifier': 'flight_control', 'progress': 'build'}
+[0.041233] (flight_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetson/Desktop/drone/drone_ws/build/flight_control', '--', '-j6', '-l6'], 'cwd': '/home/jetson/Desktop/drone/drone_ws/build/flight_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.43 3357 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1ec9b704-1d0a-405e-9bcb-ecc71c15c603.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/jetson/.local/bin:/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4e6d70fb23.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/Desktop/drone/drone_ws/build/flight_control'), ('SSH_CONNECTION', '192.168.2.43 3357 192.168.2.20 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn')]), 'shell': False}
+[0.045811] (px4_bridge) JobProgress: {'identifier': 'px4_bridge', 'progress': 'cmake'}
+[0.047118] (px4_bridge) Command: {'cmd': ['/usr/bin/cmake', '/home/jetson/Desktop/drone/drone_ws/src/px4_bridge', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCATKIN_SYMLINK_INSTALL=ON', '-DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/drone_ws/install/px4_bridge'], 'cwd': '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.43 3357 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1ec9b704-1d0a-405e-9bcb-ecc71c15c603.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/jetson/.local/bin:/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4e6d70fb23.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge'), ('SSH_CONNECTION', '192.168.2.43 3357 192.168.2.20 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn')]), 'shell': False}
+[0.050015] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'cmake'}
+[0.051762] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'build'}
+[0.052588] (unitree_lidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2', '--', '-j6', '-l6'], 'cwd': '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.43 3357 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1ec9b704-1d0a-405e-9bcb-ecc71c15c603.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/jetson/.local/bin:/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4e6d70fb23.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2'), ('SSH_CONNECTION', '192.168.2.43 3357 192.168.2.20 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble')]), 'shell': False}
+[0.059663] (unitree_lidar_sdk) JobProgress: {'identifier': 'unitree_lidar_sdk', 'progress': 'cmake'}
+[0.061373] (unitree_lidar_sdk) JobProgress: {'identifier': 'unitree_lidar_sdk', 'progress': 'build'}
+[0.062037] (unitree_lidar_sdk) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk', '--', '-j6', '-l6'], 'cwd': '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.43 3357 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1ec9b704-1d0a-405e-9bcb-ecc71c15c603.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/jetson/.local/bin:/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4e6d70fb23.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk'), ('SSH_CONNECTION', '192.168.2.43 3357 192.168.2.20 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn')]), 'shell': False}
+[0.076374] (px4_bridge) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099478] (-) TimerEvent: {}
+[0.146079] (unitree_lidar_sdk) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target example_lidar_serial\x1b[0m\n'}
+[0.146823] (unitree_lidar_sdk) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target set_ip_address\x1b[0m\n'}
+[0.154739] (unitree_lidar_sdk) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target set_to_serial_mode\x1b[0m\n'}
+[0.170945] (unitree_lidar_sdk) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target example_lidar_udp\x1b[0m\n'}
+[0.172829] (flight_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target hold_position_node\x1b[0m\n'}
+[0.174438] (unitree_lidar_sdk) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target set_to_udp_mode\x1b[0m\n'}
+[0.197609] (unitree_lidar_sdk) StdoutLine: {'line': b'[ 20%] Built target set_ip_address\n'}
+[0.199648] (unitree_lidar_sdk) StdoutLine: {'line': b'[ 40%] Built target set_to_serial_mode\n'}
+[0.200012] (-) TimerEvent: {}
+[0.202903] (unitree_lidar_sdk) StdoutLine: {'line': b'[ 60%] Built target example_lidar_serial\n'}
+[0.221573] (unitree_lidar_ros2) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/unitree_lidar_ros2_node.dir/src/unitree_lidar_ros2_node.cpp.o\x1b[0m\n'}
+[0.226440] (unitree_lidar_sdk) StdoutLine: {'line': b'[ 80%] Built target set_to_udp_mode\n'}
+[0.234857] (flight_control) StdoutLine: {'line': b'[100%] Built target hold_position_node\n'}
+[0.240335] (unitree_lidar_sdk) StdoutLine: {'line': b'[100%] Built target example_lidar_udp\n'}
+[0.261057] (flight_control) CommandEnded: {'returncode': 0}
+[0.262247] (flight_control) JobProgress: {'identifier': 'flight_control', 'progress': 'install'}
+[0.282440] (flight_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jetson/Desktop/drone/drone_ws/build/flight_control'], 'cwd': '/home/jetson/Desktop/drone/drone_ws/build/flight_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.43 3357 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1ec9b704-1d0a-405e-9bcb-ecc71c15c603.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/jetson/.local/bin:/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4e6d70fb23.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/Desktop/drone/drone_ws/build/flight_control'), ('SSH_CONNECTION', '192.168.2.43 3357 192.168.2.20 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn')]), 'shell': False}
+[0.287046] (unitree_lidar_sdk) CommandEnded: {'returncode': 0}
+[0.301610] (-) TimerEvent: {}
+[0.314208] (flight_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.314642] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/lib/flight_control/hold_position_node\n'}
+[0.314829] (flight_control) StdoutLine: {'line': b'-- Set runtime path of "/home/jetson/Desktop/drone/drone_ws/install/flight_control/lib/flight_control/hold_position_node" to ""\n'}
+[0.314998] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/ament_index/resource_index/package_run_dependencies/flight_control\n'}
+[0.315162] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/ament_index/resource_index/parent_prefix_path/flight_control\n'}
+[0.315487] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/environment/ament_prefix_path.sh\n'}
+[0.315681] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/environment/ament_prefix_path.dsv\n'}
+[0.315840] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/environment/path.sh\n'}
+[0.315990] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/environment/path.dsv\n'}
+[0.316149] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/local_setup.bash\n'}
+[0.316294] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/local_setup.sh\n'}
+[0.316532] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/local_setup.zsh\n'}
+[0.316703] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/local_setup.dsv\n'}
+[0.316851] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/package.dsv\n'}
+[0.317061] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/ament_index/resource_index/packages/flight_control\n'}
+[0.317381] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/cmake/flight_controlConfig.cmake\n'}
+[0.317602] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/cmake/flight_controlConfig-version.cmake\n'}
+[0.317767] (flight_control) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/flight_control/share/flight_control/package.xml\n'}
+[0.322719] (unitree_lidar_sdk) JobEnded: {'identifier': 'unitree_lidar_sdk', 'rc': 0}
+[0.325998] (flight_control) CommandEnded: {'returncode': 0}
+[0.358295] (flight_control) JobEnded: {'identifier': 'flight_control', 'rc': 0}
+[0.401821] (-) TimerEvent: {}
+[0.416780] (px4_bridge) StdoutLine: {'line': b'-- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.473339] (px4_bridge) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.477909] (px4_bridge) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.489288] (px4_bridge) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.501886] (-) TimerEvent: {}
+[0.507740] (px4_bridge) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.532703] (px4_bridge) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600170] (px4_bridge) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.601978] (-) TimerEvent: {}
+[0.602834] (px4_bridge) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.702202] (-) TimerEvent: {}
+[0.798434] (px4_bridge) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.802259] (-) TimerEvent: {}
+[0.902770] (-) TimerEvent: {}
+[1.003451] (-) TimerEvent: {}
+[1.032824] (px4_bridge) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.050378] (px4_bridge) StdoutLine: {'line': b'-- Generating done\n'}
+[1.052479] (px4_bridge) StderrLine: {'line': b'\x1b[33mCMake Warning:\n'}
+[1.052740] (px4_bridge) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[1.052911] (px4_bridge) StderrLine: {'line': b'\n'}
+[1.053065] (px4_bridge) StderrLine: {'line': b'    CATKIN_INSTALL_INTO_PREFIX_ROOT\n'}
+[1.053212] (px4_bridge) StderrLine: {'line': b'    CATKIN_SYMLINK_INSTALL\n'}
+[1.053360] (px4_bridge) StderrLine: {'line': b'\n'}
+[1.053507] (px4_bridge) StderrLine: {'line': b'\x1b[0m\n'}
+[1.057166] (px4_bridge) StdoutLine: {'line': b'-- Build files have been written to: /home/jetson/Desktop/drone/drone_ws/build/px4_bridge\n'}
+[1.079367] (px4_bridge) CommandEnded: {'returncode': 0}
+[1.081390] (px4_bridge) JobProgress: {'identifier': 'px4_bridge', 'progress': 'build'}
+[1.082390] (px4_bridge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge', '--', '-j6', '-l6'], 'cwd': '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.43 3357 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1ec9b704-1d0a-405e-9bcb-ecc71c15c603.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/jetson/.local/bin:/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4e6d70fb23.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge'), ('SSH_CONNECTION', '192.168.2.43 3357 192.168.2.20 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn')]), 'shell': False}
+[1.103873] (-) TimerEvent: {}
+[1.198784] (px4_bridge) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/px4_bridge_node.dir/src/px4_bridge_node.cpp.o\x1b[0m\n'}
+[1.204078] (-) TimerEvent: {}
+[1.304831] (-) TimerEvent: {}
+[1.405653] (-) TimerEvent: {}
+[1.506398] (-) TimerEvent: {}
+[1.607608] (-) TimerEvent: {}
+[1.708352] (-) TimerEvent: {}
+[1.809129] (-) TimerEvent: {}
+[1.909881] (-) TimerEvent: {}
+[2.010641] (-) TimerEvent: {}
+[2.111413] (-) TimerEvent: {}
+[2.212151] (-) TimerEvent: {}
+[2.312889] (-) TimerEvent: {}
+[2.413648] (-) TimerEvent: {}
+[2.514391] (-) TimerEvent: {}
+[2.615159] (-) TimerEvent: {}
+[2.715911] (-) TimerEvent: {}
+[2.816654] (-) TimerEvent: {}
+[2.917377] (-) TimerEvent: {}
+[3.018115] (-) TimerEvent: {}
+[3.118856] (-) TimerEvent: {}
+[3.219628] (-) TimerEvent: {}
+[3.320370] (-) TimerEvent: {}
+[3.421138] (-) TimerEvent: {}
+[3.521869] (-) TimerEvent: {}
+[3.622624] (-) TimerEvent: {}
+[3.723375] (-) TimerEvent: {}
+[3.824096] (-) TimerEvent: {}
+[3.924844] (-) TimerEvent: {}
+[4.025578] (-) TimerEvent: {}
+[4.126319] (-) TimerEvent: {}
+[4.227080] (-) TimerEvent: {}
+[4.327846] (-) TimerEvent: {}
+[4.428572] (-) TimerEvent: {}
+[4.529311] (-) TimerEvent: {}
+[4.630050] (-) TimerEvent: {}
+[4.730802] (-) TimerEvent: {}
+[4.831516] (-) TimerEvent: {}
+[4.932249] (-) TimerEvent: {}
+[5.032991] (-) TimerEvent: {}
+[5.133726] (-) TimerEvent: {}
+[5.234456] (-) TimerEvent: {}
+[5.335198] (-) TimerEvent: {}
+[5.435961] (-) TimerEvent: {}
+[5.536712] (-) TimerEvent: {}
+[5.637441] (-) TimerEvent: {}
+[5.738174] (-) TimerEvent: {}
+[5.838890] (-) TimerEvent: {}
+[5.939664] (-) TimerEvent: {}
+[6.040409] (-) TimerEvent: {}
+[6.141174] (-) TimerEvent: {}
+[6.241914] (-) TimerEvent: {}
+[6.342652] (-) TimerEvent: {}
+[6.443433] (-) TimerEvent: {}
+[6.544190] (-) TimerEvent: {}
+[6.644936] (-) TimerEvent: {}
+[6.745674] (-) TimerEvent: {}
+[6.846426] (-) TimerEvent: {}
+[6.947160] (-) TimerEvent: {}
+[7.047917] (-) TimerEvent: {}
+[7.148648] (-) TimerEvent: {}
+[7.249376] (-) TimerEvent: {}
+[7.350121] (-) TimerEvent: {}
+[7.450865] (-) TimerEvent: {}
+[7.551574] (-) TimerEvent: {}
+[7.652286] (-) TimerEvent: {}
+[7.674189] (px4_bridge) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable px4_bridge_node\x1b[0m\n'}
+[7.752477] (-) TimerEvent: {}
+[7.853233] (-) TimerEvent: {}
+[7.906534] (px4_bridge) StdoutLine: {'line': b'[100%] Built target px4_bridge_node\n'}
+[7.953428] (-) TimerEvent: {}
+[7.972208] (px4_bridge) CommandEnded: {'returncode': 0}
+[7.975316] (px4_bridge) JobProgress: {'identifier': 'px4_bridge', 'progress': 'install'}
+[7.977727] (px4_bridge) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge'], 'cwd': '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.43 3357 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1ec9b704-1d0a-405e-9bcb-ecc71c15c603.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/jetson/.local/bin:/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4e6d70fb23.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/Desktop/drone/drone_ws/build/px4_bridge'), ('SSH_CONNECTION', '192.168.2.43 3357 192.168.2.20 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn')]), 'shell': False}
+[7.997510] (px4_bridge) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.998310] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/lib/px4_bridge/px4_bridge_node\n'}
+[7.999306] (px4_bridge) StdoutLine: {'line': b'-- Set runtime path of "/home/jetson/Desktop/drone/drone_ws/install/px4_bridge/lib/px4_bridge/px4_bridge_node" to ""\n'}
+[8.000053] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/ament_index/resource_index/package_run_dependencies/px4_bridge\n'}
+[8.000300] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/ament_index/resource_index/parent_prefix_path/px4_bridge\n'}
+[8.000552] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/environment/ament_prefix_path.sh\n'}
+[8.000766] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/environment/ament_prefix_path.dsv\n'}
+[8.001051] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/environment/path.sh\n'}
+[8.001352] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/environment/path.dsv\n'}
+[8.001612] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/local_setup.bash\n'}
+[8.001922] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/local_setup.sh\n'}
+[8.002220] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/local_setup.zsh\n'}
+[8.002510] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/local_setup.dsv\n'}
+[8.003084] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.dsv\n'}
+[8.004143] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/ament_index/resource_index/packages/px4_bridge\n'}
+[8.004450] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/cmake/px4_bridgeConfig.cmake\n'}
+[8.004676] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/cmake/px4_bridgeConfig-version.cmake\n'}
+[8.004895] (px4_bridge) StdoutLine: {'line': b'-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.xml\n'}
+[8.009210] (px4_bridge) CommandEnded: {'returncode': 0}
+[8.052400] (px4_bridge) JobEnded: {'identifier': 'px4_bridge', 'rc': 0}
+[8.053817] (-) TimerEvent: {}
+[8.154348] (-) TimerEvent: {}
+[8.255401] (-) TimerEvent: {}
+[8.356239] (-) TimerEvent: {}
+[8.457095] (-) TimerEvent: {}
+[8.557960] (-) TimerEvent: {}
+[8.658806] (-) TimerEvent: {}
+[8.759682] (-) TimerEvent: {}
+[8.860543] (-) TimerEvent: {}
+[8.961411] (-) TimerEvent: {}
+[9.062279] (-) TimerEvent: {}
+[9.163142] (-) TimerEvent: {}
+[9.264009] (-) TimerEvent: {}
+[9.364857] (-) TimerEvent: {}
+[9.465717] (-) TimerEvent: {}
+[9.566588] (-) TimerEvent: {}
+[9.667479] (-) TimerEvent: {}
+[9.768322] (-) TimerEvent: {}
+[9.869191] (-) TimerEvent: {}
+[9.970062] (-) TimerEvent: {}
+[10.070902] (-) TimerEvent: {}
+[10.171772] (-) TimerEvent: {}
+[10.272625] (-) TimerEvent: {}
+[10.373494] (-) TimerEvent: {}
+[10.474344] (-) TimerEvent: {}
+[10.575195] (-) TimerEvent: {}
+[10.676080] (-) TimerEvent: {}
+[10.776893] (-) TimerEvent: {}
+[10.877717] (-) TimerEvent: {}
+[10.978582] (-) TimerEvent: {}
+[11.079459] (-) TimerEvent: {}
+[11.180288] (-) TimerEvent: {}
+[11.281145] (-) TimerEvent: {}
+[11.382033] (-) TimerEvent: {}
+[11.482901] (-) TimerEvent: {}
+[11.583778] (-) TimerEvent: {}
+[11.684879] (-) TimerEvent: {}
+[11.785701] (-) TimerEvent: {}
+[11.886558] (-) TimerEvent: {}
+[11.987450] (-) TimerEvent: {}
+[12.088306] (-) TimerEvent: {}
+[12.189175] (-) TimerEvent: {}
+[12.290041] (-) TimerEvent: {}
+[12.390909] (-) TimerEvent: {}
+[12.491785] (-) TimerEvent: {}
+[12.592629] (-) TimerEvent: {}
+[12.694282] (-) TimerEvent: {}
+[12.795732] (-) TimerEvent: {}
+[12.896631] (-) TimerEvent: {}
+[12.997514] (-) TimerEvent: {}
+[13.098359] (-) TimerEvent: {}
+[13.199198] (-) TimerEvent: {}
+[13.300080] (-) TimerEvent: {}
+[13.400941] (-) TimerEvent: {}
+[13.501802] (-) TimerEvent: {}
+[13.602646] (-) TimerEvent: {}
+[13.703529] (-) TimerEvent: {}
+[13.804362] (-) TimerEvent: {}
+[13.905230] (-) TimerEvent: {}
+[14.006120] (-) TimerEvent: {}
+[14.106991] (-) TimerEvent: {}
+[14.207869] (-) TimerEvent: {}
+[14.308694] (-) TimerEvent: {}
+[14.409444] (-) TimerEvent: {}
+[14.510304] (-) TimerEvent: {}
+[14.611163] (-) TimerEvent: {}
+[14.712026] (-) TimerEvent: {}
+[14.812872] (-) TimerEvent: {}
+[14.913722] (-) TimerEvent: {}
+[15.014579] (-) TimerEvent: {}
+[15.115448] (-) TimerEvent: {}
+[15.216283] (-) TimerEvent: {}
+[15.317139] (-) TimerEvent: {}
+[15.417985] (-) TimerEvent: {}
+[15.518827] (-) TimerEvent: {}
+[15.619696] (-) TimerEvent: {}
+[15.720547] (-) TimerEvent: {}
+[15.821401] (-) TimerEvent: {}
+[15.922234] (-) TimerEvent: {}
+[16.023108] (-) TimerEvent: {}
+[16.124015] (-) TimerEvent: {}
+[16.224882] (-) TimerEvent: {}
+[16.325761] (-) TimerEvent: {}
+[16.426642] (-) TimerEvent: {}
+[16.527527] (-) TimerEvent: {}
+[16.628396] (-) TimerEvent: {}
+[16.729247] (-) TimerEvent: {}
+[16.830108] (-) TimerEvent: {}
+[16.930972] (-) TimerEvent: {}
+[17.031852] (-) TimerEvent: {}
+[17.132707] (-) TimerEvent: {}
+[17.233583] (-) TimerEvent: {}
+[17.334456] (-) TimerEvent: {}
+[17.435369] (-) TimerEvent: {}
+[17.536217] (-) TimerEvent: {}
+[17.637090] (-) TimerEvent: {}
+[17.737946] (-) TimerEvent: {}
+[17.838802] (-) TimerEvent: {}
+[17.939686] (-) TimerEvent: {}
+[18.040570] (-) TimerEvent: {}
+[18.141432] (-) TimerEvent: {}
+[18.242314] (-) TimerEvent: {}
+[18.343168] (-) TimerEvent: {}
+[18.444088] (-) TimerEvent: {}
+[18.544949] (-) TimerEvent: {}
+[18.645825] (-) TimerEvent: {}
+[18.746717] (-) TimerEvent: {}
+[18.847608] (-) TimerEvent: {}
+[18.948455] (-) TimerEvent: {}
+[19.049338] (-) TimerEvent: {}
+[19.150224] (-) TimerEvent: {}
+[19.251119] (-) TimerEvent: {}
+[19.352006] (-) TimerEvent: {}
+[19.452811] (-) TimerEvent: {}
+[19.553665] (-) TimerEvent: {}
+[19.654532] (-) TimerEvent: {}
+[19.755415] (-) TimerEvent: {}
+[19.856262] (-) TimerEvent: {}
+[19.957123] (-) TimerEvent: {}
+[20.057981] (-) TimerEvent: {}
+[20.158859] (-) TimerEvent: {}
+[20.259745] (-) TimerEvent: {}
+[20.360592] (-) TimerEvent: {}
+[20.461399] (-) TimerEvent: {}
+[20.562508] (-) TimerEvent: {}
+[20.663401] (-) TimerEvent: {}
+[20.764239] (-) TimerEvent: {}
+[20.865059] (-) TimerEvent: {}
+[20.965891] (-) TimerEvent: {}
+[21.066742] (-) TimerEvent: {}
+[21.167654] (-) TimerEvent: {}
+[21.268531] (-) TimerEvent: {}
+[21.369411] (-) TimerEvent: {}
+[21.470289] (-) TimerEvent: {}
+[21.571171] (-) TimerEvent: {}
+[21.672075] (-) TimerEvent: {}
+[21.772939] (-) TimerEvent: {}
+[21.873797] (-) TimerEvent: {}
+[21.974675] (-) TimerEvent: {}
+[22.075547] (-) TimerEvent: {}
+[22.176419] (-) TimerEvent: {}
+[22.277286] (-) TimerEvent: {}
+[22.378162] (-) TimerEvent: {}
+[22.479026] (-) TimerEvent: {}
+[22.579923] (-) TimerEvent: {}
+[22.680769] (-) TimerEvent: {}
+[22.781624] (-) TimerEvent: {}
+[22.882488] (-) TimerEvent: {}
+[22.983326] (-) TimerEvent: {}
+[23.084204] (-) TimerEvent: {}
+[23.185064] (-) TimerEvent: {}
+[23.285942] (-) TimerEvent: {}
+[23.386794] (-) TimerEvent: {}
+[23.487683] (-) TimerEvent: {}
+[23.588553] (-) TimerEvent: {}
+[23.689401] (-) TimerEvent: {}
+[23.790248] (-) TimerEvent: {}
+[23.891102] (-) TimerEvent: {}
+[23.991965] (-) TimerEvent: {}
+[24.092800] (-) TimerEvent: {}
+[24.193667] (-) TimerEvent: {}
+[24.294521] (-) TimerEvent: {}
+[24.395279] (-) TimerEvent: {}
+[24.496153] (-) TimerEvent: {}
+[24.597023] (-) TimerEvent: {}
+[24.697916] (-) TimerEvent: {}
+[24.798787] (-) TimerEvent: {}
+[24.899699] (-) TimerEvent: {}
+[25.000579] (-) TimerEvent: {}
+[25.101546] (-) TimerEvent: {}
+[25.202952] (-) TimerEvent: {}
+[25.303925] (-) TimerEvent: {}
+[25.404762] (-) TimerEvent: {}
+[25.505620] (-) TimerEvent: {}
+[25.606457] (-) TimerEvent: {}
+[25.707299] (-) TimerEvent: {}
+[25.808155] (-) TimerEvent: {}
+[25.908983] (-) TimerEvent: {}
+[26.009820] (-) TimerEvent: {}
+[26.110626] (-) TimerEvent: {}
+[26.211458] (-) TimerEvent: {}
+[26.312300] (-) TimerEvent: {}
+[26.413151] (-) TimerEvent: {}
+[26.513973] (-) TimerEvent: {}
+[26.614794] (-) TimerEvent: {}
+[26.715652] (-) TimerEvent: {}
+[26.816469] (-) TimerEvent: {}
+[26.917292] (-) TimerEvent: {}
+[27.018125] (-) TimerEvent: {}
+[27.118950] (-) TimerEvent: {}
+[27.219815] (-) TimerEvent: {}
+[27.320666] (-) TimerEvent: {}
+[27.421492] (-) TimerEvent: {}
+[27.522339] (-) TimerEvent: {}
+[27.623200] (-) TimerEvent: {}
+[27.724051] (-) TimerEvent: {}
+[27.824893] (-) TimerEvent: {}
+[27.925707] (-) TimerEvent: {}
+[28.026502] (-) TimerEvent: {}
+[28.127330] (-) TimerEvent: {}
+[28.228173] (-) TimerEvent: {}
+[28.329001] (-) TimerEvent: {}
+[28.429823] (-) TimerEvent: {}
+[28.530675] (-) TimerEvent: {}
+[28.631434] (-) TimerEvent: {}
+[28.732139] (-) TimerEvent: {}
+[28.832831] (-) TimerEvent: {}
+[28.933534] (-) TimerEvent: {}
+[29.034237] (-) TimerEvent: {}
+[29.134948] (-) TimerEvent: {}
+[29.235659] (-) TimerEvent: {}
+[29.317491] (unitree_lidar_ros2) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable unitree_lidar_ros2_node\x1b[0m\n'}
+[29.335844] (-) TimerEvent: {}
+[29.436575] (-) TimerEvent: {}
+[29.537316] (-) TimerEvent: {}
+[29.638034] (-) TimerEvent: {}
+[29.738739] (-) TimerEvent: {}
+[29.839485] (-) TimerEvent: {}
+[29.940193] (-) TimerEvent: {}
+[30.040933] (-) TimerEvent: {}
+[30.141646] (-) TimerEvent: {}
+[30.242307] (-) TimerEvent: {}
+[30.343004] (-) TimerEvent: {}
+[30.443706] (-) TimerEvent: {}
+[30.544328] (-) TimerEvent: {}
+[30.644881] (-) TimerEvent: {}
+[30.745603] (-) TimerEvent: {}
+[30.846312] (-) TimerEvent: {}
+[30.931113] (unitree_lidar_ros2) StdoutLine: {'line': b'[100%] Built target unitree_lidar_ros2_node\n'}
+[30.946418] (-) TimerEvent: {}
+[30.971207] (unitree_lidar_ros2) CommandEnded: {'returncode': 0}
+[30.973340] (unitree_lidar_ros2) JobProgress: {'identifier': 'unitree_lidar_ros2', 'progress': 'install'}
+[30.975548] (unitree_lidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2'], 'cwd': '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jetson'), ('SSH_CLIENT', '192.168.2.43 3357 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/home/jetson/px4_ros_ws/install/mavros_extras/lib:/home/jetson/px4_ros_ws/install/mavros/lib:/home/jetson/px4_ros_ws/install/mavros_msgs/lib:/home/jetson/px4_ros_ws/install/libmavconn/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:'), ('BROWSER', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/Desktop/drone'), ('TERM_PROGRAM_VERSION', '1.112.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-1ec9b704-1d0a-405e-9bcb-ecc71c15c603.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/jetson/px4_ros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '9'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/cuda-12.6/bin:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/jetson/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/jetson/.vscode-server/cli/servers/Stable-07ff9d6178ede9a1bd12ad3399074d726ebe6e43/server/bin/remote-cli:/home/jetson/.local/bin:/home/jetson/.local/bin:/opt/ros/humble/bin:/usr/local/cuda-12.6/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-4e6d70fb23.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros2'), ('SSH_CONNECTION', '192.168.2.43 3357 192.168.2.20 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jetson/px4_ros_ws/install/mavros/local/lib/python3.10/dist-packages:/home/jetson/px4_ros_ws/install/mavros_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetson/px4_ros_ws/install/mavros_extras:/home/jetson/px4_ros_ws/install/mavros:/home/jetson/px4_ros_ws/install/mavros_msgs:/home/jetson/px4_ros_ws/install/libmavconn:/opt/ros/humble')]), 'shell': False}
+[30.996527] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[30.997790] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[30.998862] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/lib/unitree_lidar_ros2/unitree_lidar_ros2_node\n'}
+[31.021061] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/view.rviz\n'}
+[31.041761] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/launch.py\n'}
+[31.046574] (-) TimerEvent: {}
+[31.063409] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/package_run_dependencies/unitree_lidar_ros2\n'}
+[31.081954] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/parent_prefix_path/unitree_lidar_ros2\n'}
+[31.105847] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.sh\n'}
+[31.130374] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/ament_prefix_path.dsv\n'}
+[31.146771] (-) TimerEvent: {}
+[31.152641] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.sh\n'}
+[31.173024] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/environment/path.dsv\n'}
+[31.195792] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.bash\n'}
+[31.218423] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.sh\n'}
+[31.242008] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.zsh\n'}
+[31.246882] (-) TimerEvent: {}
+[31.265189] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/local_setup.dsv\n'}
+[31.285761] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.dsv\n'}
+[31.307971] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/ament_index/resource_index/packages/unitree_lidar_ros2\n'}
+[31.333224] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config.cmake\n'}
+[31.347108] (-) TimerEvent: {}
+[31.360608] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/cmake/unitree_lidar_ros2Config-version.cmake\n'}
+[31.382019] (unitree_lidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros2/share/unitree_lidar_ros2/package.xml\n'}
+[31.409822] (unitree_lidar_ros2) CommandEnded: {'returncode': 0}
+[31.447559] (-) TimerEvent: {}
+[31.460306] (unitree_lidar_ros2) JobEnded: {'identifier': 'unitree_lidar_ros2', 'rc': 0}
+[31.463290] (-) EventReactorShutdown: {}

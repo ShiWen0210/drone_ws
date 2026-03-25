@@ -1,0 +1,18 @@
+[100%] Built target px4_bridge_node
+-- Install configuration: ""
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/lib/px4_bridge/px4_bridge_node
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/ament_index/resource_index/package_run_dependencies/px4_bridge
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/ament_index/resource_index/parent_prefix_path/px4_bridge
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/environment/ament_prefix_path.sh
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/environment/path.sh
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/environment/path.dsv
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/local_setup.bash
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/local_setup.sh
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/local_setup.zsh
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/local_setup.dsv
+-- Installing: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.dsv
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/ament_index/resource_index/packages/px4_bridge
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/cmake/px4_bridgeConfig.cmake
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/cmake/px4_bridgeConfig-version.cmake
+-- Up-to-date: /home/jetson/Desktop/drone/drone_ws/install/px4_bridge/share/px4_bridge/package.xml

@@ -1,0 +1,12 @@
+setup.cfg
+setup.py
+px4_bridge_py/__init__.py
+px4_bridge_py/px4_bridge_node.py
+px4_bridge_py/px4_mission.py
+px4_bridge_py.egg-info/PKG-INFO
+px4_bridge_py.egg-info/SOURCES.txt
+px4_bridge_py.egg-info/dependency_links.txt
+px4_bridge_py.egg-info/entry_points.txt
+px4_bridge_py.egg-info/requires.txt
+px4_bridge_py.egg-info/top_level.txt
+px4_bridge_py.egg-info/zip-safe

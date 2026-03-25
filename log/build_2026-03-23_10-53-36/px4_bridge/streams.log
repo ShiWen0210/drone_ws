@@ -1,0 +1,24 @@
+[0.039s] Invoking command in '/home/jetson/Desktop/drone/build/px4_bridge': /usr/bin/cmake --build /home/jetson/Desktop/drone/build/px4_bridge -- -j6 -l6
+[0.132s] [35m[1mConsolidate compiler generated dependencies of target px4_bridge_node[0m
+[0.182s] [100%] Built target px4_bridge_node
+[0.239s] Invoked command in '/home/jetson/Desktop/drone/build/px4_bridge' returned '0': /usr/bin/cmake --build /home/jetson/Desktop/drone/build/px4_bridge -- -j6 -l6
+[0.243s] Invoking command in '/home/jetson/Desktop/drone/build/px4_bridge': /usr/bin/cmake --install /home/jetson/Desktop/drone/build/px4_bridge
+[0.256s] -- Install configuration: ""
+[0.271s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/lib/px4_bridge/px4_bridge_node
+[0.271s] -- Set runtime path of "/home/jetson/Desktop/drone/install/px4_bridge/lib/px4_bridge/px4_bridge_node" to ""
+[0.272s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/ament_index/resource_index/package_run_dependencies/px4_bridge
+[0.272s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/ament_index/resource_index/parent_prefix_path/px4_bridge
+[0.273s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/environment/ament_prefix_path.sh
+[0.274s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/environment/ament_prefix_path.dsv
+[0.275s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/environment/path.sh
+[0.276s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/environment/path.dsv
+[0.277s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/local_setup.bash
+[0.278s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/local_setup.sh
+[0.278s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/local_setup.zsh
+[0.278s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/local_setup.dsv
+[0.279s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/package.dsv
+[0.279s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/ament_index/resource_index/packages/px4_bridge
+[0.279s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/cmake/px4_bridgeConfig.cmake
+[0.279s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/cmake/px4_bridgeConfig-version.cmake
+[0.280s] -- Installing: /home/jetson/Desktop/drone/install/px4_bridge/share/px4_bridge/package.xml
+[0.281s] Invoked command in '/home/jetson/Desktop/drone/build/px4_bridge' returned '0': /usr/bin/cmake --install /home/jetson/Desktop/drone/build/px4_bridge

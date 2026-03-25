@@ -1,0 +1,12 @@
+[0.036s] Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk -- -j6 -l6
+[0.118s] [35m[1mConsolidate compiler generated dependencies of target example_lidar_serial[0m
+[0.118s] [35m[1mConsolidate compiler generated dependencies of target set_ip_address[0m
+[0.126s] [35m[1mConsolidate compiler generated dependencies of target set_to_serial_mode[0m
+[0.142s] [35m[1mConsolidate compiler generated dependencies of target example_lidar_udp[0m
+[0.146s] [35m[1mConsolidate compiler generated dependencies of target set_to_udp_mode[0m
+[0.169s] [ 20%] Built target set_ip_address
+[0.171s] [ 40%] Built target set_to_serial_mode
+[0.175s] [ 60%] Built target example_lidar_serial
+[0.198s] [ 80%] Built target set_to_udp_mode
+[0.212s] [100%] Built target example_lidar_udp
+[0.259s] Invoked command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk' returned '0': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_sdk -- -j6 -l6

@@ -1,0 +1,1 @@
+Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/unitree_lidar_ros': /usr/bin/cmake /home/jetson/Desktop/drone/drone_ws/src/unilidar_sdk2-main/unitree_lidar_ros/src/unitree_lidar_ros -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/jetson/Desktop/drone/drone_ws/install/unitree_lidar_ros

@@ -1,0 +1,2 @@
+[0.051s] Invoking command in '/home/jetson/Desktop/drone/drone_ws/build/flight_control': /usr/bin/cmake --build /home/jetson/Desktop/drone/drone_ws/build/flight_control -- -j6 -l6
+[0.168s] [100%] Built target hold_position_node

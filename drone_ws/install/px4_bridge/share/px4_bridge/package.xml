@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>px4_bridge</name>
+  <version>0.0.1</version>
+  <description>PX4 bridge using MAVSDK for ROS2</description>
+  <maintainer email="you@example.com">maintainer</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>mavros_msgs</depend>
+  <exec_depend>mavsdk</exec_depend>
+</package>
