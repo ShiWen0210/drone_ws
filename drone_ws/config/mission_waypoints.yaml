@@ -1,7 +1,7 @@
 # Mission waypoints for SLAM-based position controller
 # connection can be overridden by command-line
 connection: "udp://:14540"
-height: 1.5
+height: 0.2
 hold_time: 2.0
 kp: 0.8
 vel_max: 1.0

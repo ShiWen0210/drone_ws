@@ -3,7 +3,7 @@ set -euo pipefail
 # Simple shell wrapper to run the Python mission runner with ROS2 environment sourced
 # Usage: ./run_slam_mission.sh [--config path] [--connection conn] [--pose-topic topic]
 
-ROOT_DIR="$(cd "$(dirname "$0")/../../.." && pwd)"
+ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 CONFIG_FILE="${ROOT_DIR}/config/mission_waypoints.yaml"
 PY_RUNNER="${ROOT_DIR}/src/px4_bridge_py/px4_bridge_py/run_slam_mission.py"
 

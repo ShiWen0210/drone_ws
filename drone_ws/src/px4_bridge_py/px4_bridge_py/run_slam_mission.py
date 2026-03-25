@@ -57,7 +57,7 @@ def main():
         print('Connection string required (either in config or via --connection)')
         return
 
-    height = cfg.get('height', 1.5)
+    height = cfg.get('height', 1.0)
     hold_time = cfg.get('hold_time', 5.0)
     kp = cfg.get('kp', 0.8)
     vel_max = cfg.get('vel_max', 1.0)

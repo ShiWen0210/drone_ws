@@ -94,7 +94,7 @@ class RosPoseReader:
             return self._pose
 
 
-async def run_controller(connection: str, pose_reader: RosPoseReader, target: tuple, kp: float, vel_max: float, hold_time: float):
+async def run_controller(connection: str, pose_reader: RosPoseReader, target: tuple, kp: float, vel_max: float, hold_time: float, alt_diff_threshold: float = 0.5):
     if System is None:
         print('MAVSDK Python not found. Please install with: pip install mavsdk')
         return
@@ -116,12 +116,24 @@ async def run_controller(connection: str, pose_reader: RosPoseReader, target: tu
             break
         await asyncio.sleep(0.5)
 
+    # 读取一次飞控当前高度（相对起始点），用于起飞前检查/记录
+    fcu_alt = None
+    try:
+        async for pos in drone.telemetry.position():
+            fcu_alt = getattr(pos, 'relative_altitude_m', None)
+            break
+    except Exception:
+        fcu_alt = None
+    if fcu_alt is not None:
+        print(f'FCU reported relative altitude: {fcu_alt} m')
+
     print('Arming...')
     await drone.action.arm()
 
-    print('Takeoff to safe hover 1.5 m')
+    print(f'Takeoff to target hover {target[2]} m')
     try:
-        await drone.action.set_takeoff_altitude(1.5)
+        # 使用传入的目标高度 target[2] 作为起飞高度（直接使用，不做 max 限制）
+        await drone.action.set_takeoff_altitude(float(target[2]))
     except Exception:
         pass
     await drone.action.takeoff()
@@ -150,6 +162,23 @@ async def run_controller(connection: str, pose_reader: RosPoseReader, target: tu
                 continue
 
             cx, cy, cz = current
+            # 读取一次飞控高度并与 SLAM 高度比对，用于检测高度偏差
+            try:
+                async for pos in drone.telemetry.position():
+                    fcu_alt = getattr(pos, 'relative_altitude_m', None)
+                    break
+            except Exception:
+                fcu_alt = None
+            if fcu_alt is not None:
+                height_diff = abs(cz - fcu_alt)
+                if height_diff > alt_diff_threshold:
+                    print(f'高度差过大：SLAM {cz:.2f} m vs FCU {fcu_alt:.2f} m (diff {height_diff:.2f} m)，触发降落')
+                    try:
+                        await drone.offboard.stop()
+                    except Exception:
+                        pass
+                    await drone.action.land()
+                    return
             tx, ty, tz = target
             ex = tx - cx
             ey = ty - cy
@@ -212,6 +241,7 @@ def main():
     parser.add_argument('--kp', type=float, default=0.8)
     parser.add_argument('--vel-max', type=float, default=1.5)
     parser.add_argument('--hold-time', type=float, default=5.0)
+    parser.add_argument('--alt-diff-threshold', type=float, default=0.5, help='SLAM 与飞控高度差阈值（m），超限触发降落')
 
     args = parser.parse_args()
 
@@ -222,7 +252,7 @@ def main():
 
     # run MAVSDK asyncio loop
     try:
-        asyncio.run(run_controller(args.connection, pose_reader, target, args.kp, args.vel_max, args.hold_time))
+        asyncio.run(run_controller(args.connection, pose_reader, target, args.kp, args.vel_max, args.hold_time, args.alt_diff_threshold))
     except KeyboardInterrupt:
         print('Interrupted')
 
